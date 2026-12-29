@@ -1,0 +1,1023 @@
+== distance 9 part 0/10
+T 21 dx 9: classes 4874667, here 500696, allowance 12 (share of y within it 0.961), nodes 6:5021 7:24797 8:124334 9:500696, 13s
+T23 T 21 dx 9 K 6 part 0/10 complete: x done 500696 of 500696, open x 0 (y 0), words 1812367, tries 7165435, tests 2.03e+10, 110s; level nodes/left/words 6:5021/48/69 7:16246/8/21 8:43359/2/11 9:72618/0/9 cycles walk 3.04e+10 filter 7.97e+11 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 0/10 FIN T 21: x 0, open 0
+== distance 9 part 1/10
+T 21 dx 9: classes 4874667, here 477822, allowance 12 (share of y within it 0.961), nodes 6:4841 7:23736 8:117929 9:477822, 15s
+T23 T 21 dx 9 K 6 part 1/10 complete: x done 477822 of 477822, open x 0 (y 0), words 1691911, tries 6794187, tests 1.96e+10, 94s; level nodes/left/words 6:4841/51/66 7:15295/9/21 8:41456/2/11 9:69310/0/9 cycles walk 2.32e+10 filter 6.56e+11 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 1/10 FIN T 21: x 0, open 0
+== distance 9 part 2/10
+T 21 dx 9: classes 4874667, here 485835, allowance 12 (share of y within it 0.961), nodes 6:4761 7:23495 8:119793 9:485835, 10s
+T23 T 21 dx 9 K 6 part 2/10 complete: x done 485835 of 485835, open x 0 (y 0), words 1658761, tries 6687303, tests 1.92e+10, 83s; level nodes/left/words 6:4761/48/66 7:14735/8/22 8:40611/2/11 9:68383/0/9 cycles walk 2.18e+10 filter 6.01e+11 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 2/10 FIN T 21: x 0, open 0
+== distance 9 part 3/10
+T 21 dx 9: classes 4874667, here 498461, allowance 12 (share of y within it 0.961), nodes 6:5034 7:24901 8:123168 9:498461, 14s
+T23 T 21 dx 9 K 6 part 3/10 complete: x done 498461 of 498461, open x 0 (y 0), words 1823876, tries 7202778, tests 2.03e+10, 101s; level nodes/left/words 6:5034/49/70 7:16233/8/21 8:44108/2/11 9:75690/0/9 cycles walk 2.57e+10 filter 7.22e+11 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 3/10 FIN T 21: x 0, open 0
+== distance 9 part 4/10
+T 21 dx 9: classes 4874667, here 473139, allowance 12 (share of y within it 0.961), nodes 6:4808 7:23662 8:117692 9:473139, 15s
+T23 T 21 dx 9 K 6 part 4/10 complete: x done 473139 of 473139, open x 0 (y 0), words 1695195, tries 6740939, tests 1.94e+10, 105s; level nodes/left/words 6:4808/48/69 7:15571/8/21 8:41228/2/11 9:67744/0/9 cycles walk 2.7e+10 filter 7.36e+11 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 4/10 FIN T 21: x 0, open 0
+== distance 9 part 5/10
+T 21 dx 9: classes 4874667, here 472322, allowance 12 (share of y within it 0.961), nodes 6:4793 7:23643 8:117499 9:472322, 13s
+T23 T 21 dx 9 K 6 part 5/10 complete: x done 472322 of 472322, open x 0 (y 0), words 1651125, tries 6654620, tests 1.94e+10, 107s; level nodes/left/words 6:4793/47/67 7:15100/8/21 8:40129/2/11 9:68303/0/9 cycles walk 2.91e+10 filter 7.66e+11 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 5/10 FIN T 21: x 0, open 0
+== distance 9 part 6/10
+T 21 dx 9: classes 4874667, here 491572, allowance 12 (share of y within it 0.961), nodes 6:4845 7:24412 8:121320 9:491572, 16s
+T23 T 21 dx 9 K 6 part 6/10 complete: x done 491572 of 491572, open x 0 (y 0), words 1822697, tries 7119759, tests 1.96e+10, 103s; level nodes/left/words 6:4845/50/69 7:15808/8/21 8:43266/2/11 9:75973/0/9 cycles walk 2.96e+10 filter 7.15e+11 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 6/10 FIN T 21: x 0, open 0
+== distance 9 part 7/10
+T 21 dx 9: classes 4874667, here 507540, allowance 12 (share of y within it 0.961), nodes 6:5035 7:25250 8:125069 9:507540, 18s
+T23 T 21 dx 9 K 6 part 7/10 complete: x done 507540 of 507540, open x 0 (y 0), words 1875231, tries 7365288, tests 2.04e+10, 106s; level nodes/left/words 6:5035/53/69 7:16564/8/22 8:45051/2/11 9:78381/0/9 cycles walk 3.11e+10 filter 7.24e+11 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 7/10 FIN T 21: x 0, open 0
+== distance 9 part 8/10
+T 21 dx 9: classes 4874667, here 494045, allowance 12 (share of y within it 0.961), nodes 6:4953 7:24501 8:121632 9:494045, 11s
+T23 T 21 dx 9 K 6 part 8/10 complete: x done 494045 of 494045, open x 0 (y 0), words 1694314, tries 6852758, tests 2e+10, 89s; level nodes/left/words 6:4953/46/68 7:15947/7/21 8:42178/1/11 9:69539/0/8 cycles walk 2.36e+10 filter 6.45e+11 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 8/10 FIN T 21: x 0, open 0
+== distance 9 part 9/10
+T 21 dx 9: classes 4874667, here 473235, allowance 12 (share of y within it 0.961), nodes 6:4804 7:23510 8:117390 9:473235, 14s
+T23 T 21 dx 9 K 6 part 9/10 complete: x done 473235 of 473235, open x 1 (y 1), words 1675282, tries 6708940, tests 1.94e+10, 94s; level nodes/left/words 6:4804/48/68 7:15056/8/20 8:39830/2/11 9:67224/0/9 cycles walk 2.39e+10 filter 6.6e+11 pairs 0
+retry 0: T23 T 21 dx 9 K 9 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 74, tries 895, tests 4.03e+06, 4s; level nodes/left/words 9:1/0/74 cycles walk 2.95e+06 filter 1.25e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 9 part 9/10 FIN T 21: x 0, open 0
+== distance 10 part 0/60
+T 21 dx 10: classes 5672231, here 94753, allowance 11 (share of y within it 0.679), nodes 6:858 7:3528 8:13653 9:37679 10:94753, 19s
+T23 T 21 dx 10 K 6 part 0/60 complete: x done 94753 of 94753, open x 112 (y 266), words 11264470, tries 21979979, tests 1.7e+10, 109s; level nodes/left/words 6:858/39770/100 7:3528/13627/36 8:13624/4770/21 9:37346/1404/16 10:92508/0/110 cycles walk 1.1e+11 filter 8.57e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 112 of 112, open x 1 (y 1), words 221399, tries 419532, tests 8.96e+08, 9s; level nodes/left/words 10:112/0/1977 cycles walk 3.17e+09 filter 4.16e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 1522, tries 3715, tests 7.02e+06, 4s; level nodes/left/words 10:1/0/1522 cycles walk 1.67e+07 filter 2.83e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 0/60 FIN T 21: x 0, open 0
+== distance 10 part 1/60
+T 21 dx 10: classes 5672231, here 107723, allowance 11 (share of y within it 0.679), nodes 6:845 7:3578 8:14186 9:41248 10:107723, 21s
+T23 T 21 dx 10 K 6 part 1/60 complete: x done 107723 of 107723, open x 127 (y 617), words 12788954, tries 25028071, tests 1.85e+10, 119s; level nodes/left/words 6:845/40273/99 7:3572/14203/39 8:14139/5453/22 9:40985/1764/16 10:105538/0/110 cycles walk 1.36e+11 filter 9.22e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 127 of 127, open x 0 (y 0), words 158152, tries 312387, tests 1.11e+09, 9s; level nodes/left/words 10:127/0/1245 cycles walk 2.28e+09 filter 4.79e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 1/60 FIN T 21: x 0, open 0
+== distance 10 part 2/60
+T 21 dx 10: classes 5672231, here 102680, allowance 11 (share of y within it 0.679), nodes 6:775 7:3375 8:13205 9:39174 10:102680, 20s
+T23 T 21 dx 10 K 6 part 2/60 complete: x done 102680 of 102680, open x 69 (y 145), words 12169077, tries 23775671, tests 1.64e+10, 111s; level nodes/left/words 6:775/37659/106 7:3371/13517/39 8:13145/5085/21 9:38791/1594/16 10:100195/0/110 cycles walk 1.37e+11 filter 8.49e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 69 of 69, open x 0 (y 0), words 55862, tries 119965, tests 5.3e+08, 7s; level nodes/left/words 10:69/0/810 cycles walk 8.42e+08 filter 2.28e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 2/60 FIN T 21: x 0, open 0
+== distance 10 part 3/60
+T 21 dx 10: classes 5672231, here 104057, allowance 11 (share of y within it 0.679), nodes 6:890 7:3808 8:14780 9:41237 10:104057, 18s
+T23 T 21 dx 10 K 6 part 3/60 complete: x done 104057 of 104057, open x 57 (y 402), words 11392921, tries 22401983, tests 1.96e+10, 108s; level nodes/left/words 6:890/41919/103 7:3802/16077/39 8:14705/6124/21 9:40853/1771/16 10:101868/0/100 cycles walk 1.01e+11 filter 8.73e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 57 of 57, open x 0 (y 0), words 74498, tries 142907, tests 4.39e+08, 5s; level nodes/left/words 10:57/0/1307 cycles walk 8.93e+08 filter 1.8e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 3/60 FIN T 21: x 0, open 0
+== distance 10 part 4/60
+T 21 dx 10: classes 5672231, here 87711, allowance 11 (share of y within it 0.679), nodes 6:783 7:3315 8:12587 9:34882 10:87711, 19s
+T23 T 21 dx 10 K 6 part 4/60 complete: x done 87711 of 87711, open x 49 (y 69), words 9645176, tries 19002077, tests 1.67e+10, 105s; level nodes/left/words 6:783/42065/101 7:3315/14506/36 8:12534/5414/21 9:34540/1661/16 10:85456/0/101 cycles walk 9.4e+10 filter 8.39e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 49 of 49, open x 1 (y 1), words 112049, tries 200876, tests 3.92e+08, 5s; level nodes/left/words 10:49/0/2287 cycles walk 1.35e+09 filter 1.59e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 3048, tries 5113, tests 9.39e+06, 3s; level nodes/left/words 10:1/0/3048 cycles walk 2.39e+07 filter 4.01e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 4/60 FIN T 21: x 0, open 0
+== distance 10 part 5/60
+T 21 dx 10: classes 5672231, here 75490, allowance 11 (share of y within it 0.679), nodes 6:747 7:3172 8:11816 9:31329 10:75490, 17s
+T23 T 21 dx 10 K 6 part 5/60 complete: x done 75490 of 75490, open x 56 (y 103), words 7992493, tries 15745409, tests 1.45e+10, 88s; level nodes/left/words 6:747/38354/105 7:3167/13136/34 8:11755/4859/20 9:30995/1449/16 10:73578/0/96 cycles walk 7.51e+10 filter 6.86e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 56 of 56, open x 0 (y 0), words 50532, tries 102605, tests 4.53e+08, 5s; level nodes/left/words 10:56/0/902 cycles walk 7.45e+08 filter 1.9e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 5/60 FIN T 21: x 0, open 0
+== distance 10 part 6/60
+T 21 dx 10: classes 5672231, here 112650, allowance 11 (share of y within it 0.679), nodes 6:857 7:3732 8:14441 9:42612 10:112650, 18s
+T23 T 21 dx 10 K 6 part 6/60 complete: x done 112650 of 112650, open x 104 (y 191), words 13668695, tries 26711635, tests 2.01e+10, 116s; level nodes/left/words 6:857/42018/100 7:3732/15922/39 8:14420/6420/21 9:42354/2043/16 10:110771/0/112 cycles walk 1.19e+11 filter 9.19e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 104 of 104, open x 0 (y 0), words 104311, tries 205818, tests 8.43e+08, 7s; level nodes/left/words 10:104/0/1003 cycles walk 1.25e+09 filter 3.36e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 6/60 FIN T 21: x 0, open 0
+== distance 10 part 7/60
+T 21 dx 10: classes 5672231, here 102564, allowance 11 (share of y within it 0.679), nodes 6:848 7:3605 8:13895 9:39660 10:102564, 17s
+T23 T 21 dx 10 K 6 part 7/60 complete: x done 102564 of 102564, open x 138 (y 451), words 13018441, tries 25352183, tests 1.87e+10, 108s; level nodes/left/words 6:848/40449/102 7:3599/14576/38 8:13795/5883/21 9:39112/1888/16 10:99518/0/119 cycles walk 1.13e+11 filter 8.37e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 138 of 138, open x 2 (y 19), words 357055, tries 646936, tests 1.23e+09, 9s; level nodes/left/words 10:138/0/2587 cycles walk 3.78e+09 filter 5.19e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 2 of 2, open x 0 (y 0), words 84855, tries 167181, tests 2.85e+07, 4s; level nodes/left/words 10:2/0/42428 cycles walk 9.21e+08 filter 1.35e+09 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 7/60 FIN T 21: x 0, open 0
+== distance 10 part 8/60
+T 21 dx 10: classes 5672231, here 105071, allowance 11 (share of y within it 0.679), nodes 6:876 7:3711 8:14297 9:40580 10:105071, 19s
+T23 T 21 dx 10 K 6 part 8/60 complete: x done 105071 of 105071, open x 53 (y 99), words 11643076, tries 22952207, tests 1.89e+10, 110s; level nodes/left/words 6:876/41537/97 7:3705/15067/37 8:14220/5540/21 9:40234/1711/16 10:103003/0/102 cycles walk 1.1e+11 filter 8.84e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 53 of 53, open x 0 (y 0), words 102505, tries 187294, tests 4.08e+08, 4s; level nodes/left/words 10:53/0/1934 cycles walk 8.61e+08 filter 1.41e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 8/60 FIN T 21: x 0, open 0
+== distance 10 part 9/60
+T 21 dx 10: classes 5672231, here 86382, allowance 11 (share of y within it 0.679), nodes 6:750 7:3178 8:12194 9:33794 10:86382, 15s
+T23 T 21 dx 10 K 6 part 9/60 complete: x done 86382 of 86382, open x 35 (y 55), words 9870378, tries 19489632, tests 1.61e+10, 86s; level nodes/left/words 6:750/42188/99 7:3172/14829/37 8:12166/5566/21 9:33616/1629/16 10:85170/0/104 cycles walk 8.1e+10 filter 6.88e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 35 of 35, open x 0 (y 0), words 35641, tries 74526, tests 2.55e+08, 4s; level nodes/left/words 10:35/0/1018 cycles walk 4.71e+08 filter 1.04e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 9/60 FIN T 21: x 0, open 0
+== distance 10 part 10/60
+T 21 dx 10: classes 5672231, here 85756, allowance 11 (share of y within it 0.679), nodes 6:807 7:3471 8:12891 9:34764 10:85756, 15s
+T23 T 21 dx 10 K 6 part 10/60 complete: x done 85756 of 85756, open x 32 (y 43), words 9108296, tries 17997404, tests 1.53e+10, 82s; level nodes/left/words 6:807/37823/102 7:3464/12687/36 8:12849/4622/20 9:34576/1318/16 10:84319/0/96 cycles walk 7.33e+10 filter 6.55e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 32 of 32, open x 1 (y 1), words 67430, tries 119880, tests 2.38e+08, 3s; level nodes/left/words 10:32/0/2107 cycles walk 5.48e+08 filter 7.82e+09 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 971, tries 2404, tests 7.69e+06, 3s; level nodes/left/words 10:1/0/971 cycles walk 9.98e+06 filter 2.68e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 10/60 FIN T 21: x 0, open 0
+== distance 10 part 11/60
+T 21 dx 10: classes 5672231, here 78160, allowance 11 (share of y within it 0.679), nodes 6:738 7:3134 8:11517 9:31291 10:78160, 15s
+T23 T 21 dx 10 K 6 part 11/60 complete: x done 78160 of 78160, open x 100 (y 398), words 9675454, tries 18970678, tests 1.51e+10, 82s; level nodes/left/words 6:738/38180/104 7:3132/13824/34 8:11477/5111/20 9:31017/1608/16 10:76291/0/115 cycles walk 7.87e+10 filter 6.41e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 100 of 100, open x 2 (y 2), words 199473, tries 363400, tests 8.12e+08, 5s; level nodes/left/words 10:100/0/1995 cycles walk 1.66e+09 filter 2.76e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 2 of 2, open x 0 (y 0), words 20832, tries 36302, tests 2.13e+07, 3s; level nodes/left/words 10:2/0/10416 cycles walk 1.55e+08 filter 8.73e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 11/60 FIN T 21: x 0, open 0
+== distance 10 part 12/60
+T 21 dx 10: classes 5672231, here 87549, allowance 11 (share of y within it 0.679), nodes 6:768 7:3252 8:12780 9:35105 10:87549, 17s
+T23 T 21 dx 10 K 6 part 12/60 complete: x done 87549 of 87549, open x 41 (y 59), words 8956743, tries 17771025, tests 1.56e+10, 86s; level nodes/left/words 6:768/39785/103 7:3248/13641/37 8:12669/5216/21 9:34415/1570/16 10:84627/0/94 cycles walk 7.29e+10 filter 6.75e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 41 of 41, open x 0 (y 0), words 42918, tries 90913, tests 2.98e+08, 4s; level nodes/left/words 10:41/0/1047 cycles walk 3.95e+08 filter 9.84e+09 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 12/60 FIN T 21: x 0, open 0
+== distance 10 part 13/60
+T 21 dx 10: classes 5672231, here 95891, allowance 11 (share of y within it 0.679), nodes 6:811 7:3515 8:13201 9:37224 10:95891, 15s
+T23 T 21 dx 10 K 6 part 13/60 complete: x done 95891 of 95891, open x 73 (y 600), words 11909450, tries 23348100, tests 1.78e+10, 92s; level nodes/left/words 6:811/41434/101 7:3515/14908/37 8:13186/5564/21 9:37022/1795/16 10:94308/0/115 cycles walk 9.36e+10 filter 7.07e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 73 of 73, open x 2 (y 7), words 162424, tries 283727, tests 5.93e+08, 5s; level nodes/left/words 10:73/0/2225 cycles walk 1.3e+09 filter 1.98e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 2 of 2, open x 0 (y 0), words 53115, tries 88305, tests 2.75e+07, 3s; level nodes/left/words 10:2/0/26558 cycles walk 4.11e+08 filter 1.2e+09 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 13/60 FIN T 21: x 0, open 0
+== distance 10 part 14/60
+T 21 dx 10: classes 5672231, here 105448, allowance 11 (share of y within it 0.679), nodes 6:811 7:3621 8:14541 9:41152 10:105448, 14s
+T23 T 21 dx 10 K 6 part 14/60 complete: x done 105448 of 105448, open x 146 (y 1397), words 13220345, tries 25812321, tests 1.9e+10, 103s; level nodes/left/words 6:811/38829/109 7:3621/14390/37 8:14493/5720/21 9:40842/1963/16 10:103491/0/116 cycles walk 1.14e+11 filter 8.35e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 146 of 146, open x 0 (y 0), words 211817, tries 402035, tests 1.26e+09, 7s; level nodes/left/words 10:146/0/1451 cycles walk 1.85e+09 filter 4.4e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 14/60 FIN T 21: x 0, open 0
+== distance 10 part 15/60
+T 21 dx 10: classes 5672231, here 103667, allowance 11 (share of y within it 0.679), nodes 6:814 7:3714 8:14512 9:40869 10:103667, 14s
+T23 T 21 dx 10 K 6 part 15/60 complete: x done 103667 of 103667, open x 36 (y 63), words 10596631, tries 20950592, tests 1.75e+10, 93s; level nodes/left/words 6:814/38709/106 7:3714/13557/39 8:14444/5422/21 9:40408/1665/16 10:101059/0/93 cycles walk 8.77e+10 filter 7.61e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 36 of 36, open x 0 (y 0), words 70180, tries 136243, tests 3e+08, 4s; level nodes/left/words 10:36/0/1949 cycles walk 6.05e+08 filter 1.04e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 15/60 FIN T 21: x 0, open 0
+== distance 10 part 16/60
+T 21 dx 10: classes 5672231, here 113491, allowance 11 (share of y within it 0.679), nodes 6:810 7:3760 8:14848 9:43547 10:113491, 17s
+T23 T 21 dx 10 K 6 part 16/60 complete: x done 113491 of 113491, open x 58 (y 202), words 12436350, tries 24439830, tests 1.8e+10, 101s; level nodes/left/words 6:810/36968/104 7:3750/13845/39 8:14765/5452/21 9:43017/1706/16 10:110892/0/101 cycles walk 1.03e+11 filter 8.02e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 58 of 58, open x 3 (y 5), words 195486, tries 344683, tests 4.95e+08, 4s; level nodes/left/words 10:58/0/3370 cycles walk 1.52e+09 filter 1.75e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 3 of 3, open x 0 (y 0), words 30793, tries 59016, tests 3.82e+07, 3s; level nodes/left/words 10:3/0/10264 cycles walk 2.47e+08 filter 1.5e+09 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 16/60 FIN T 21: x 0, open 0
+== distance 10 part 17/60
+T 21 dx 10: classes 5672231, here 92183, allowance 11 (share of y within it 0.679), nodes 6:794 7:3401 8:12716 9:35980 10:92183, 15s
+T23 T 21 dx 10 K 6 part 17/60 complete: x done 92183 of 92183, open x 165 (y 351), words 12851349, tries 24876818, tests 1.81e+10, 97s; level nodes/left/words 6:794/41776/100 7:3401/15034/38 8:12705/5882/21 9:35810/2030/16 10:90831/0/130 cycles walk 1.04e+11 filter 7.67e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 165 of 165, open x 0 (y 0), words 182915, tries 365750, tests 1.27e+09, 7s; level nodes/left/words 10:165/0/1109 cycles walk 1.73e+09 filter 4.7e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 17/60 FIN T 21: x 0, open 0
+== distance 10 part 18/60
+T 21 dx 10: classes 5672231, here 98579, allowance 11 (share of y within it 0.679), nodes 6:793 7:3507 8:13479 9:38328 10:98579, 18s
+T23 T 21 dx 10 K 6 part 18/60 complete: x done 98579 of 98579, open x 71 (y 204), words 11435942, tries 22328017, tests 1.84e+10, 100s; level nodes/left/words 6:793/43358/102 7:3507/15790/38 8:13447/6213/21 9:37915/1895/16 10:95374/0/108 cycles walk 9.53e+10 filter 7.9e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 71 of 71, open x 0 (y 0), words 79071, tries 158513, tests 5.82e+08, 5s; level nodes/left/words 10:71/0/1114 cycles walk 7.51e+08 filter 2.1e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 18/60 FIN T 21: x 0, open 0
+== distance 10 part 19/60
+T 21 dx 10: classes 5672231, here 94832, allowance 11 (share of y within it 0.679), nodes 6:755 7:3382 8:13128 9:36817 10:94832, 16s
+T23 T 21 dx 10 K 6 part 19/60 complete: x done 94832 of 94832, open x 78 (y 125), words 12056295, tries 23513366, tests 1.71e+10, 95s; level nodes/left/words 6:755/38433/106 7:3382/14399/37 8:13125/5698/21 9:36651/1900/16 10:93094/0/118 cycles walk 1.01e+11 filter 7.54e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 78 of 78, open x 0 (y 0), words 80477, tries 162231, tests 6.34e+08, 6s; level nodes/left/words 10:78/0/1032 cycles walk 8.76e+08 filter 2.34e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 19/60 FIN T 21: x 0, open 0
+== distance 10 part 20/60
+T 21 dx 10: classes 5672231, here 95220, allowance 11 (share of y within it 0.679), nodes 6:807 7:3560 8:13797 9:37981 10:95220, 15s
+T23 T 21 dx 10 K 6 part 20/60 complete: x done 95220 of 95220, open x 94 (y 179), words 11487056, tries 22475787, tests 1.97e+10, 107s; level nodes/left/words 6:807/43406/104 7:3560/16425/36 8:13737/6762/21 9:37564/2328/16 10:92989/0/112 cycles walk 9.91e+10 filter 8.72e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 94 of 94, open x 0 (y 0), words 111530, tries 224850, tests 7.77e+08, 5s; level nodes/left/words 10:94/0/1186 cycles walk 9.96e+08 filter 2.57e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 20/60 FIN T 21: x 0, open 0
+== distance 10 part 21/60
+T 21 dx 10: classes 5672231, here 83866, allowance 11 (share of y within it 0.679), nodes 6:780 7:3409 8:12988 9:34706 10:83866, 15s
+T23 T 21 dx 10 K 6 part 21/60 complete: x done 83866 of 83866, open x 52 (y 92), words 8967869, tries 17695718, tests 1.7e+10, 92s; level nodes/left/words 6:780/43062/100 7:3409/14776/36 8:12970/5941/20 9:34519/1822/16 10:82253/0/97 cycles walk 7.79e+10 filter 7.63e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 52 of 52, open x 0 (y 0), words 33824, tries 72490, tests 3.96e+08, 4s; level nodes/left/words 10:52/0/650 cycles walk 3.35e+08 filter 1.33e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 21/60 FIN T 21: x 0, open 0
+== distance 10 part 22/60
+T 21 dx 10: classes 5672231, here 94313, allowance 11 (share of y within it 0.679), nodes 6:747 7:3281 8:13321 9:37533 10:94313, 15s
+T23 T 21 dx 10 K 6 part 22/60 complete: x done 94313 of 94313, open x 46 (y 73), words 10248102, tries 20117356, tests 1.68e+10, 83s; level nodes/left/words 6:747/40057/101 7:3281/15140/38 8:13282/5723/21 9:37190/1842/16 10:92187/0/100 cycles walk 7.9e+10 filter 6.53e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 46 of 46, open x 0 (y 0), words 38881, tries 80058, tests 3.55e+08, 4s; level nodes/left/words 10:46/0/845 cycles walk 3.62e+08 filter 1.2e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 22/60 FIN T 21: x 0, open 0
+== distance 10 part 23/60
+T 21 dx 10: classes 5672231, here 96094, allowance 11 (share of y within it 0.679), nodes 6:782 7:3507 8:13341 9:37664 10:96094, 15s
+T23 T 21 dx 10 K 6 part 23/60 complete: x done 96094 of 96094, open x 187 (y 606), words 12862823, tries 24895243, tests 1.83e+10, 95s; level nodes/left/words 6:782/41339/105 7:3507/15105/38 8:13328/6107/21 9:37513/2066/16 10:94548/0/124 cycles walk 1.03e+11 filter 7.52e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 187 of 187, open x 0 (y 0), words 205138, tries 400126, tests 1.54e+09, 8s; level nodes/left/words 10:187/0/1097 cycles walk 1.84e+09 filter 5.45e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 23/60 FIN T 21: x 0, open 0
+== distance 10 part 24/60
+T 21 dx 10: classes 5672231, here 85054, allowance 11 (share of y within it 0.679), nodes 6:722 7:3237 8:12086 9:33257 10:85054, 15s
+T23 T 21 dx 10 K 6 part 24/60 complete: x done 85054 of 85054, open x 145 (y 1694), words 10593187, tries 20610603, tests 1.66e+10, 84s; level nodes/left/words 6:722/41192/100 7:3233/15294/37 8:12019/6253/21 9:32829/1984/16 10:82533/0/117 cycles walk 8.39e+10 filter 6.72e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 145 of 145, open x 3 (y 5), words 462321, tries 815695, tests 1.29e+09, 7s; level nodes/left/words 10:145/0/3188 cycles walk 3.92e+09 filter 4.79e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 3 of 3, open x 0 (y 0), words 27678, tries 53197, tests 3.18e+07, 3s; level nodes/left/words 10:3/0/9226 cycles walk 2.39e+08 filter 1.39e+09 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 24/60 FIN T 21: x 0, open 0
+== distance 10 part 25/60
+T 21 dx 10: classes 5672231, here 75334, allowance 11 (share of y within it 0.679), nodes 6:738 7:3153 8:11693 9:30900 10:75334, 18s
+T23 T 21 dx 10 K 6 part 25/60 complete: x done 75334 of 75334, open x 92 (y 350), words 8992557, tries 17669698, tests 1.59e+10, 88s; level nodes/left/words 6:738/40983/98 7:3146/14606/34 8:11595/5716/20 9:30414/1892/16 10:73328/0/110 cycles walk 7.58e+10 filter 6.82e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 92 of 92, open x 0 (y 0), words 97042, tries 191644, tests 7.72e+08, 5s; level nodes/left/words 10:92/0/1055 cycles walk 8.38e+08 filter 2.59e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 25/60 FIN T 21: x 0, open 0
+== distance 10 part 26/60
+T 21 dx 10: classes 5672231, here 70530, allowance 11 (share of y within it 0.679), nodes 6:697 7:2986 8:10888 9:28764 10:70530, 16s
+T23 T 21 dx 10 K 6 part 26/60 complete: x done 70530 of 70530, open x 63 (y 226), words 7822686, tries 15381374, tests 1.43e+10, 81s; level nodes/left/words 6:697/38100/100 7:2979/14260/35 8:10818/5642/20 9:28283/1719/16 10:68272/0/102 cycles walk 6.85e+10 filter 6.33e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 63 of 63, open x 0 (y 0), words 77234, tries 156424, tests 4.67e+08, 4s; level nodes/left/words 10:63/0/1226 cycles walk 6.81e+08 filter 1.54e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 26/60 FIN T 21: x 0, open 0
+== distance 10 part 27/60
+T 21 dx 10: classes 5672231, here 102240, allowance 11 (share of y within it 0.679), nodes 6:820 7:3549 8:13971 9:39878 10:102240, 15s
+T23 T 21 dx 10 K 6 part 27/60 complete: x done 102240 of 102240, open x 72 (y 149), words 11333806, tries 22287676, tests 1.78e+10, 100s; level nodes/left/words 6:820/41384/105 7:3549/14439/38 8:13957/5285/21 9:39643/1693/16 10:100450/0/101 cycles walk 9.7e+10 filter 8.14e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 72 of 72, open x 0 (y 0), words 62625, tries 129127, tests 6.07e+08, 5s; level nodes/left/words 10:72/0/870 cycles walk 6.04e+08 filter 2.08e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 27/60 FIN T 21: x 0, open 0
+== distance 10 part 28/60
+T 21 dx 10: classes 5672231, here 86694, allowance 11 (share of y within it 0.679), nodes 6:787 7:3449 8:13022 9:35306 10:86694, 16s
+T23 T 21 dx 10 K 6 part 28/60 complete: x done 86694 of 86694, open x 78 (y 262), words 9957707, tries 19574650, tests 1.76e+10, 98s; level nodes/left/words 6:787/41153/101 7:3449/15049/37 8:12991/5959/20 9:35076/1892/16 10:85018/0/105 cycles walk 8.92e+10 filter 8.07e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 78 of 78, open x 0 (y 0), words 91721, tries 176886, tests 6.3e+08, 5s; level nodes/left/words 10:78/0/1176 cycles walk 8.33e+08 filter 2.22e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 28/60 FIN T 21: x 0, open 0
+== distance 10 part 29/60
+T 21 dx 10: classes 5672231, here 90643, allowance 11 (share of y within it 0.679), nodes 6:747 7:3301 8:12597 9:35324 10:90643, 16s
+T23 T 21 dx 10 K 6 part 29/60 complete: x done 90643 of 90643, open x 70 (y 203), words 10536687, tries 20611222, tests 1.6e+10, 94s; level nodes/left/words 6:747/39841/108 7:3301/13776/37 8:12590/5337/21 9:35188/1642/16 10:89306/0/106 cycles walk 9.16e+10 filter 7.36e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 70 of 70, open x 0 (y 0), words 59813, tries 121255, tests 5.92e+08, 5s; level nodes/left/words 10:70/0/854 cycles walk 5.7e+08 filter 2.15e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 29/60 FIN T 21: x 0, open 0
+== distance 10 part 30/60
+T 21 dx 10: classes 5672231, here 99075, allowance 11 (share of y within it 0.679), nodes 6:844 7:3752 8:14341 9:39415 10:99075, 18s
+T23 T 21 dx 10 K 6 part 30/60 complete: x done 99075 of 99075, open x 103 (y 490), words 11833443, tries 23128311, tests 1.91e+10, 109s; level nodes/left/words 6:844/42607/97 7:3752/14836/39 8:14319/5777/21 9:39111/1883/16 10:96916/0/110 cycles walk 1.06e+11 filter 8.8e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 103 of 103, open x 0 (y 0), words 107036, tries 217380, tests 8.33e+08, 6s; level nodes/left/words 10:103/0/1039 cycles walk 1.53e+09 filter 3.63e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 30/60 FIN T 21: x 0, open 0
+== distance 10 part 31/60
+T 21 dx 10: classes 5672231, here 102302, allowance 11 (share of y within it 0.679), nodes 6:799 7:3482 8:13607 9:39011 10:102302, 19s
+T23 T 21 dx 10 K 6 part 31/60 complete: x done 102302 of 102302, open x 124 (y 271), words 13327390, tries 25927605, tests 1.84e+10, 106s; level nodes/left/words 6:799/42936/99 7:3476/15338/38 8:13528/6055/21 9:38531/2013/16 10:99768/0/122 cycles walk 1.15e+11 filter 8.27e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 124 of 124, open x 0 (y 0), words 125356, tries 252246, tests 9.94e+08, 6s; level nodes/left/words 10:124/0/1011 cycles walk 1.14e+09 filter 3.36e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 31/60 FIN T 21: x 0, open 0
+== distance 10 part 32/60
+T 21 dx 10: classes 5672231, here 96379, allowance 11 (share of y within it 0.679), nodes 6:844 7:3619 8:14081 9:38791 10:96379, 17s
+T23 T 21 dx 10 K 6 part 32/60 complete: x done 96379 of 96379, open x 70 (y 168), words 11034240, tries 21645675, tests 1.82e+10, 105s; level nodes/left/words 6:844/41157/103 7:3619/14631/35 8:14042/5784/20 9:38480/1806/16 10:94416/0/105 cycles walk 9.89e+10 filter 8.53e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 70 of 70, open x 0 (y 0), words 52537, tries 111447, tests 5.52e+08, 5s; level nodes/left/words 10:70/0/751 cycles walk 5.25e+08 filter 2e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 32/60 FIN T 21: x 0, open 0
+== distance 10 part 33/60
+T 21 dx 10: classes 5672231, here 112310, allowance 11 (share of y within it 0.679), nodes 6:878 7:3948 8:15463 9:43720 10:112310, 16s
+T23 T 21 dx 10 K 6 part 33/60 complete: x done 112310 of 112310, open x 76 (y 186), words 12097871, tries 23831753, tests 1.86e+10, 103s; level nodes/left/words 6:878/38864/105 7:3948/13904/40 8:15439/5262/21 9:43491/1561/16 10:110271/0/98 cycles walk 1.05e+11 filter 8.3e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 76 of 76, open x 0 (y 0), words 93522, tries 177486, tests 6.04e+08, 6s; level nodes/left/words 10:76/0/1231 cycles walk 1.29e+09 filter 2.7e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 33/60 FIN T 21: x 0, open 0
+== distance 10 part 34/60
+T 21 dx 10: classes 5672231, here 76910, allowance 11 (share of y within it 0.679), nodes 6:741 7:3149 8:11389 9:30671 10:76910, 15s
+T23 T 21 dx 10 K 6 part 34/60 complete: x done 76910 of 76910, open x 47 (y 95), words 8319456, tries 16425324, tests 1.46e+10, 80s; level nodes/left/words 6:741/40204/100 7:3149/13571/37 8:11340/4831/20 9:30302/1427/16 10:74825/0/99 cycles walk 6.88e+10 filter 6.37e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 47 of 47, open x 0 (y 0), words 32448, tries 71423, tests 3.69e+08, 5s; level nodes/left/words 10:47/0/690 cycles walk 3.63e+08 filter 1.36e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 34/60 FIN T 21: x 0, open 0
+== distance 10 part 35/60
+T 21 dx 10: classes 5672231, here 99445, allowance 11 (share of y within it 0.679), nodes 6:817 7:3561 8:13711 9:38621 10:99445, 15s
+T23 T 21 dx 10 K 6 part 35/60 complete: x done 99445 of 99445, open x 177 (y 484), words 13211563, tries 25639023, tests 1.84e+10, 101s; level nodes/left/words 6:817/41172/101 7:3561/14847/37 8:13669/5690/21 9:38182/1883/16 10:96626/0/125 cycles walk 1.11e+11 filter 8.13e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 177 of 177, open x 0 (y 0), words 114570, tries 249220, tests 1.33e+09, 7s; level nodes/left/words 10:177/0/647 cycles walk 1.15e+09 filter 4.64e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 35/60 FIN T 21: x 0, open 0
+== distance 10 part 36/60
+T 21 dx 10: classes 5672231, here 96888, allowance 11 (share of y within it 0.679), nodes 6:787 7:3480 8:13366 9:37552 10:96888, 16s
+T23 T 21 dx 10 K 6 part 36/60 complete: x done 96888 of 96888, open x 143 (y 422), words 13516908, tries 26119815, tests 1.77e+10, 91s; level nodes/left/words 6:787/40304/100 7:3480/14426/37 8:13335/5692/21 9:37282/1847/16 10:94700/0/131 cycles walk 1.07e+11 filter 7.07e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 143 of 143, open x 0 (y 0), words 233199, tries 439279, tests 1.18e+09, 7s; level nodes/left/words 10:143/0/1631 cycles walk 2.01e+09 filter 4.1e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 36/60 FIN T 21: x 0, open 0
+== distance 10 part 37/60
+T 21 dx 10: classes 5672231, here 91935, allowance 11 (share of y within it 0.679), nodes 6:810 7:3553 8:13327 9:36585 10:91935, 15s
+T23 T 21 dx 10 K 6 part 37/60 complete: x done 91935 of 91935, open x 59 (y 139), words 11516014, tries 22465833, tests 1.86e+10, 98s; level nodes/left/words 6:810/42086/97 7:3553/15383/35 8:13299/6194/20 9:36366/1981/16 10:90628/0/115 cycles walk 9.66e+10 filter 7.96e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 59 of 59, open x 1 (y 2), words 106405, tries 198605, tests 4.38e+08, 4s; level nodes/left/words 10:59/0/1803 cycles walk 9.79e+08 filter 1.5e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 493, tries 1013, tests 7.5e+06, 3s; level nodes/left/words 10:1/0/493 cycles walk 5.1e+06 filter 2.6e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 37/60 FIN T 21: x 0, open 0
+== distance 10 part 38/60
+T 21 dx 10: classes 5672231, here 90191, allowance 11 (share of y within it 0.679), nodes 6:753 7:3334 8:12985 9:36207 10:90191, 16s
+T23 T 21 dx 10 K 6 part 38/60 complete: x done 90191 of 90191, open x 35 (y 80), words 9430374, tries 18620960, tests 1.59e+10, 83s; level nodes/left/words 6:753/39067/99 7:3334/13480/37 8:12945/5255/21 9:35946/1567/16 10:88432/0/95 cycles walk 7.71e+10 filter 6.49e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 35 of 35, open x 0 (y 0), words 33577, tries 68862, tests 2.86e+08, 4s; level nodes/left/words 10:35/0/959 cycles walk 3.41e+08 filter 9.88e+09 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 38/60 FIN T 21: x 0, open 0
+== distance 10 part 39/60
+T 21 dx 10: classes 5672231, here 95745, allowance 11 (share of y within it 0.679), nodes 6:806 7:3393 8:13291 9:37635 10:95745, 15s
+T23 T 21 dx 10 K 6 part 39/60 complete: x done 95745 of 95745, open x 59 (y 273), words 10408446, tries 20425816, tests 1.68e+10, 93s; level nodes/left/words 6:806/38863/103 7:3387/14636/37 8:13177/5593/21 9:36963/1663/16 10:92285/0/101 cycles walk 8.78e+10 filter 7.56e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 59 of 59, open x 0 (y 0), words 62121, tries 124636, tests 4.24e+08, 4s; level nodes/left/words 10:59/0/1053 cycles walk 5.65e+08 filter 1.46e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 39/60 FIN T 21: x 0, open 0
+== distance 10 part 40/60
+T 21 dx 10: classes 5672231, here 103482, allowance 11 (share of y within it 0.679), nodes 6:809 7:3490 8:13701 9:39577 10:103482, 18s
+T23 T 21 dx 10 K 6 part 40/60 complete: x done 103482 of 103482, open x 135 (y 1909), words 12378972, tries 24362570, tests 1.83e+10, 108s; level nodes/left/words 6:809/41351/101 7:3484/14891/37 8:13647/5787/21 9:39232/1866/16 10:101185/0/111 cycles walk 1.11e+11 filter 8.56e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 135 of 135, open x 5 (y 5), words 469278, tries 835067, tests 1.23e+09, 7s; level nodes/left/words 10:135/0/3476 cycles walk 3.93e+09 filter 4.46e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 5 of 5, open x 0 (y 0), words 221539, tries 351158, tests 7.37e+07, 3s; level nodes/left/words 10:5/0/44308 cycles walk 1.94e+09 filter 3.28e+09 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 40/60 FIN T 21: x 0, open 0
+== distance 10 part 41/60
+T 21 dx 10: classes 5672231, here 83261, allowance 11 (share of y within it 0.679), nodes 6:718 7:3253 8:12429 9:33738 10:83261, 18s
+T23 T 21 dx 10 K 6 part 41/60 complete: x done 83261 of 83261, open x 77 (y 132), words 9551865, tries 18811338, tests 1.6e+10, 93s; level nodes/left/words 6:718/42511/102 7:3248/15025/36 8:12385/5787/21 9:33516/1745/16 10:81765/0/105 cycles walk 8.87e+10 filter 7.19e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 77 of 77, open x 0 (y 0), words 80806, tries 164098, tests 6.81e+08, 6s; level nodes/left/words 10:77/0/1049 cycles walk 1.24e+09 filter 3.1e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 41/60 FIN T 21: x 0, open 0
+== distance 10 part 42/60
+T 21 dx 10: classes 5672231, here 88122, allowance 11 (share of y within it 0.679), nodes 6:754 7:3198 8:12617 9:35114 10:88122, 17s
+T23 T 21 dx 10 K 6 part 42/60 complete: x done 88122 of 88122, open x 34 (y 141), words 9751348, tries 19237238, tests 1.61e+10, 92s; level nodes/left/words 6:754/38839/105 7:3198/14187/37 8:12610/5388/20 9:34982/1727/16 10:86629/0/101 cycles walk 8.73e+10 filter 7.24e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 34 of 34, open x 1 (y 1), words 74675, tries 130659, tests 2.78e+08, 5s; level nodes/left/words 10:34/0/2196 cycles walk 7.56e+08 filter 1.1e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 5695, tries 10009, tests 1.09e+07, 4s; level nodes/left/words 10:1/0/5695 cycles walk 4.79e+07 filter 4.28e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 42/60 FIN T 21: x 0, open 0
+== distance 10 part 43/60
+T 21 dx 10: classes 5672231, here 73245, allowance 11 (share of y within it 0.679), nodes 6:750 7:3248 8:11723 9:30510 10:73245, 16s
+T23 T 21 dx 10 K 6 part 43/60 complete: x done 73245 of 73245, open x 76 (y 319), words 8880874, tries 17369432, tests 1.62e+10, 89s; level nodes/left/words 6:750/41879/101 7:3248/14242/35 8:11717/5589/20 9:30389/1882/16 10:72107/0/110 cycles walk 7.63e+10 filter 7.03e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 76 of 76, open x 1 (y 1), words 220548, tries 380448, tests 6.52e+08, 5s; level nodes/left/words 10:76/0/2902 cycles walk 1.85e+09 filter 2.45e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 29989, tries 49257, tests 2.07e+07, 3s; level nodes/left/words 10:1/0/29989 cycles walk 2.43e+08 filter 9.3e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 43/60 FIN T 21: x 0, open 0
+== distance 10 part 44/60
+T 21 dx 10: classes 5672231, here 97228, allowance 11 (share of y within it 0.679), nodes 6:819 7:3689 8:14221 9:38709 10:97228, 16s
+T23 T 21 dx 10 K 6 part 44/60 complete: x done 97228 of 97228, open x 38 (y 169), words 10636795, tries 20978491, tests 1.89e+10, 102s; level nodes/left/words 6:819/40061/105 7:3689/15241/36 8:14196/6092/21 9:38462/1999/16 10:95323/0/100 cycles walk 9.08e+10 filter 7.75e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 38 of 38, open x 0 (y 0), words 87918, tries 173266, tests 3.18e+08, 4s; level nodes/left/words 10:38/0/2314 cycles walk 1.07e+09 filter 1.36e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 44/60 FIN T 21: x 0, open 0
+== distance 10 part 45/60
+T 21 dx 10: classes 5672231, here 101098, allowance 11 (share of y within it 0.679), nodes 6:759 7:3360 8:13268 9:38785 10:101098, 17s
+T23 T 21 dx 10 K 6 part 45/60 complete: x done 101098 of 101098, open x 127 (y 434), words 13108703, tries 25512051, tests 1.8e+10, 104s; level nodes/left/words 6:759/40910/105 7:3360/14706/40 8:13255/5811/21 9:38616/1967/16 10:99364/0/121 cycles walk 1.11e+11 filter 8.41e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 127 of 127, open x 0 (y 0), words 176670, tries 335230, tests 1.08e+09, 6s; level nodes/left/words 10:127/0/1391 cycles walk 1.62e+09 filter 3.97e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 45/60 FIN T 21: x 0, open 0
+== distance 10 part 46/60
+T 21 dx 10: classes 5672231, here 106393, allowance 11 (share of y within it 0.679), nodes 6:840 7:3772 8:14537 9:41131 10:106393, 15s
+T23 T 21 dx 10 K 6 part 46/60 complete: x done 106393 of 106393, open x 145 (y 279), words 15466225, tries 29947307, tests 2.23e+10, 115s; level nodes/left/words 6:840/46730/94 7:3772/18375/37 8:14481/7495/21 9:40844/2595/16 10:104771/0/136 cycles walk 1.3e+11 filter 9.32e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 145 of 145, open x 0 (y 0), words 114341, tries 242007, tests 1.12e+09, 7s; level nodes/left/words 10:145/0/789 cycles walk 1.16e+09 filter 3.92e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 46/60 FIN T 21: x 0, open 0
+== distance 10 part 47/60
+T 21 dx 10: classes 5672231, here 113384, allowance 11 (share of y within it 0.679), nodes 6:867 7:3928 8:15597 9:44426 10:113384, 16s
+T23 T 21 dx 10 K 6 part 47/60 complete: x done 113384 of 113384, open x 129 (y 453), words 13637257, tries 26640145, tests 2.18e+10, 113s; level nodes/left/words 6:867/47430/97 7:3918/16917/37 8:15458/6597/21 9:43697/2169/16 10:109742/0/113 cycles walk 1.17e+11 filter 9.33e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 129 of 129, open x 1 (y 1), words 228024, tries 418304, tests 1.05e+09, 6s; level nodes/left/words 10:129/0/1768 cycles walk 1.93e+09 filter 3.61e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 13657, tries 24226, tests 7.21e+06, 3s; level nodes/left/words 10:1/0/13657 cycles walk 1.06e+08 filter 2.77e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 47/60 FIN T 21: x 0, open 0
+== distance 10 part 48/60
+T 21 dx 10: classes 5672231, here 114657, allowance 11 (share of y within it 0.679), nodes 6:813 7:3582 8:14492 9:43539 10:114657, 15s
+T23 T 21 dx 10 K 6 part 48/60 complete: x done 114657 of 114657, open x 110 (y 721), words 13542371, tries 26442983, tests 1.85e+10, 94s; level nodes/left/words 6:813/39134/108 7:3577/14792/37 8:14379/5785/22 9:42840/1757/16 10:111315/0/111 cycles walk 1.07e+11 filter 7.43e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 110 of 110, open x 1 (y 20), words 246874, tries 458449, tests 9.5e+08, 6s; level nodes/left/words 10:110/0/2244 cycles walk 2.13e+09 filter 3.33e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 124528, tries 253508, tests 2.11e+07, 4s; level nodes/left/words 10:1/0/124528 cycles walk 1.31e+09 filter 1.18e+09 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 48/60 FIN T 21: x 0, open 0
+== distance 10 part 49/60
+T 21 dx 10: classes 5672231, here 96426, allowance 11 (share of y within it 0.679), nodes 6:841 7:3612 8:14034 9:38760 10:96426, 15s
+T23 T 21 dx 10 K 6 part 49/60 complete: x done 96426 of 96426, open x 68 (y 114), words 10591903, tries 20847963, tests 1.79e+10, 90s; level nodes/left/words 6:841/42210/105 7:3612/14414/37 8:13978/5329/21 9:38341/1567/16 10:93961/0/101 cycles walk 8.31e+10 filter 7.3e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 68 of 68, open x 0 (y 0), words 94619, tries 183209, tests 6.12e+08, 5s; level nodes/left/words 10:68/0/1391 cycles walk 8.57e+08 filter 2.2e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 49/60 FIN T 21: x 0, open 0
+== distance 10 part 50/60
+T 21 dx 10: classes 5672231, here 104241, allowance 11 (share of y within it 0.679), nodes 6:881 7:3788 8:14628 9:40850 10:104241, 15s
+T23 T 21 dx 10 K 6 part 50/60 complete: x done 104241 of 104241, open x 91 (y 182), words 12234858, tries 23966590, tests 1.96e+10, 96s; level nodes/left/words 6:881/40971/102 7:3788/14789/37 8:14573/5870/21 9:40420/1877/16 10:101534/0/109 cycles walk 9.8e+10 filter 7.81e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 91 of 91, open x 1 (y 1), words 121382, tries 242852, tests 7.41e+08, 5s; level nodes/left/words 10:91/0/1334 cycles walk 1.15e+09 filter 2.56e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 364, tries 1123, tests 5.67e+06, 3s; level nodes/left/words 10:1/0/364 cycles walk 4.24e+06 filter 1.77e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 50/60 FIN T 21: x 0, open 0
+== distance 10 part 51/60
+T 21 dx 10: classes 5672231, here 93882, allowance 11 (share of y within it 0.679), nodes 6:775 7:3325 8:12901 9:36795 10:93882, 15s
+T23 T 21 dx 10 K 6 part 51/60 complete: x done 93882 of 93882, open x 111 (y 285), words 12034991, tries 23412608, tests 1.81e+10, 93s; level nodes/left/words 6:775/41536/105 7:3321/15521/38 8:12847/6100/21 9:36468/2096/16 10:91800/0/119 cycles walk 9.84e+10 filter 7.38e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 111 of 111, open x 0 (y 0), words 91379, tries 195566, tests 8.85e+08, 6s; level nodes/left/words 10:111/0/823 cycles walk 9.62e+08 filter 3.19e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 51/60 FIN T 21: x 0, open 0
+== distance 10 part 52/60
+T 21 dx 10: classes 5672231, here 90347, allowance 11 (share of y within it 0.679), nodes 6:805 7:3610 8:13877 9:36826 10:90347, 15s
+T23 T 21 dx 10 K 6 part 52/60 complete: x done 90347 of 90347, open x 54 (y 142), words 9694018, tries 19097480, tests 1.75e+10, 94s; level nodes/left/words 6:805/41287/104 7:3610/14800/36 8:13846/5729/20 9:36444/1735/16 10:87899/0/98 cycles walk 8.49e+10 filter 7.59e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 54 of 54, open x 1 (y 1), words 110665, tries 196143, tests 4.13e+08, 4s; level nodes/left/words 10:54/0/2049 cycles walk 9.2e+08 filter 1.41e+10 pairs 0
+retry 1: T23 T 21 dx 10 K 10 part 0/1 complete: x done 1 of 1, open x 0 (y 0), words 1459, tries 2524, tests 6.67e+06, 3s; level nodes/left/words 10:1/0/1459 cycles walk 1.17e+07 filter 2.57e+08 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 52/60 FIN T 21: x 0, open 0
+== distance 10 part 53/60
+T 21 dx 10: classes 5672231, here 97215, allowance 11 (share of y within it 0.679), nodes 6:769 7:3316 8:13054 9:37441 10:97215, 15s
+T23 T 21 dx 10 K 6 part 53/60 complete: x done 97215 of 97215, open x 58 (y 83), words 11641868, tries 22779571, tests 1.82e+10, 92s; level nodes/left/words 6:769/42480/99 7:3316/15693/38 8:13027/6062/21 9:37217/2039/16 10:95652/0/110 cycles walk 9.3e+10 filter 7.36e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 58 of 58, open x 0 (y 0), words 53021, tries 107434, tests 4.25e+08, 4s; level nodes/left/words 10:58/0/914 cycles walk 4.81e+08 filter 1.4e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 53/60 FIN T 21: x 0, open 0
+== distance 10 part 54/60
+T 21 dx 10: classes 5672231, here 92340, allowance 11 (share of y within it 0.679), nodes 6:735 7:3161 8:12291 9:35516 10:92340, 15s
+T23 T 21 dx 10 K 6 part 54/60 complete: x done 92340 of 92340, open x 58 (y 97), words 10689948, tries 21000427, tests 1.71e+10, 91s; level nodes/left/words 6:735/42915/102 7:3161/16247/39 8:12287/6375/21 9:35422/1925/16 10:91123/0/106 cycles walk 9e+10 filter 7.28e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 58 of 58, open x 0 (y 0), words 77978, tries 146202, tests 4.32e+08, 4s; level nodes/left/words 10:58/0/1344 cycles walk 6.52e+08 filter 1.42e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 54/60 FIN T 21: x 0, open 0
+== distance 10 part 55/60
+T 21 dx 10: classes 5672231, here 80139, allowance 11 (share of y within it 0.679), nodes 6:769 7:3242 8:12134 9:32607 10:80139, 15s
+T23 T 21 dx 10 K 6 part 55/60 complete: x done 80139 of 80139, open x 126 (y 418), words 9787870, tries 19134537, tests 1.8e+10, 91s; level nodes/left/words 6:769/44176/99 7:3238/16510/34 8:12085/6838/20 9:32151/2354/16 10:77669/0/114 cycles walk 8.57e+10 filter 7.42e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 126 of 126, open x 0 (y 0), words 141283, tries 286261, tests 1.08e+09, 6s; level nodes/left/words 10:126/0/1121 cycles walk 1.3e+09 filter 3.67e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 55/60 FIN T 21: x 0, open 0
+== distance 10 part 56/60
+T 21 dx 10: classes 5672231, here 88979, allowance 11 (share of y within it 0.679), nodes 6:803 7:3313 8:12762 9:35425 10:88979, 15s
+T23 T 21 dx 10 K 6 part 56/60 complete: x done 88979 of 88979, open x 43 (y 116), words 9591957, tries 18981591, tests 1.65e+10, 85s; level nodes/left/words 6:803/38793/103 7:3313/13488/37 8:12674/5218/21 9:34828/1700/16 10:85990/0/100 cycles walk 7.68e+10 filter 6.73e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 43 of 43, open x 0 (y 0), words 63514, tries 113392, tests 3.59e+08, 4s; level nodes/left/words 10:43/0/1477 cycles walk 5.13e+08 filter 1.2e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 56/60 FIN T 21: x 0, open 0
+== distance 10 part 57/60
+T 21 dx 10: classes 5672231, here 94531, allowance 11 (share of y within it 0.679), nodes 6:818 7:3566 8:13776 9:38177 10:94531, 15s
+T23 T 21 dx 10 K 6 part 57/60 complete: x done 94531 of 94531, open x 49 (y 158), words 10296654, tries 20258125, tests 1.93e+10, 97s; level nodes/left/words 6:818/44598/102 7:3566/16495/37 8:13724/6575/21 9:37814/2014/16 10:92325/0/99 cycles walk 8.62e+10 filter 7.94e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 49 of 49, open x 0 (y 0), words 40867, tries 83375, tests 4.24e+08, 4s; level nodes/left/words 10:49/0/834 cycles walk 3.96e+08 filter 1.46e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 57/60 FIN T 21: x 0, open 0
+== distance 10 part 58/60
+T 21 dx 10: classes 5672231, here 95833, allowance 11 (share of y within it 0.679), nodes 6:768 7:3406 8:13232 9:37246 10:95833, 15s
+T23 T 21 dx 10 K 6 part 58/60 complete: x done 95833 of 95833, open x 62 (y 126), words 11586724, tries 22741953, tests 1.76e+10, 92s; level nodes/left/words 6:768/40441/105 7:3406/14768/36 8:13217/6026/21 9:37084/1932/16 10:94336/0/111 cycles walk 9.45e+10 filter 7.35e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 62 of 62, open x 0 (y 0), words 97493, tries 182471, tests 4.67e+08, 4s; level nodes/left/words 10:62/0/1572 cycles walk 8.49e+08 filter 1.6e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 58/60 FIN T 21: x 0, open 0
+== distance 10 part 59/60
+T 21 dx 10: classes 5672231, here 81623, allowance 11 (share of y within it 0.679), nodes 6:767 7:3282 8:12651 9:33671 10:81623, 15s
+T23 T 21 dx 10 K 6 part 59/60 complete: x done 81623 of 81623, open x 31 (y 62), words 8563847, tries 16917200, tests 1.6e+10, 78s; level nodes/left/words 6:767/38420/103 7:3276/13870/37 8:12536/5541/20 9:33062/1764/16 10:78567/0/96 cycles walk 6.76e+10 filter 6.23e+11 pairs 0
+retry 0: T23 T 21 dx 10 K 10 part 0/1 complete: x done 31 of 31, open x 0 (y 0), words 22012, tries 45963, tests 2.31e+08, 4s; level nodes/left/words 10:31/0/710 cycles walk 3.8e+08 filter 1.07e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 10 part 59/60 FIN T 21: x 0, open 0
+== distance 11 part 0/60
+T 21 dx 11: classes 966108, here 16705, allowance 10 (share of y within it 0.262), nodes 6:462 7:1536 8:4091 9:7537 10:10522 11:16705, 8s
+T23 T 21 dx 11 K 6 part 0/60 complete: x done 16705 of 16705, open x 1630 (y 66334), words 23719782, tries 39436861, tests 1.89e+11, 675s; level nodes/left/words 6:462/697912/64 7:1536/493118/25 8:4091/346694/18 9:7537/239204/16 10:10522/133475/16 11:16705/4/1394 cycles walk 3.28e+11 filter 5.67e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1630 of 1630, open x 33 (y 165), words 6291892, tries 10125147, tests 4.43e+10, 284s; level nodes/left/words 11:1630/0/3860 cycles walk 9.06e+10 filter 2.42e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 33 of 33, open x 1 (y 4), words 1966882, tries 3371852, tests 1.6e+09, 22s; level nodes/left/words 11:33/0/59602 cycles walk 3.2e+10 filter 1.02e+11 pairs 26
+x 156647609 dist 11 words 28232 labelling 2041: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 0/60 FIN T 21: x 1, open 0
+== distance 11 part 1/60
+T 21 dx 11: classes 966108, here 18970, allowance 10 (share of y within it 0.262), nodes 6:484 7:1638 8:4520 9:8747 10:12191 11:18970, 7s
+T23 T 21 dx 11 K 6 part 1/60 complete: x done 18970 of 18970, open x 1783 (y 34828), words 26639685, tries 44183966, tests 2.17e+11, 888s; level nodes/left/words 6:484/681756/65 7:1638/493549/24 8:4520/359826/18 9:8747/260921/16 10:12191/149296/16 11:18970/2/1378 cycles walk 4.62e+11 filter 7.32e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1783 of 1783, open x 20 (y 98), words 5284153, tries 8619517, tests 4.45e+10, 271s; level nodes/left/words 11:1783/0/2964 cycles walk 6.89e+10 filter 2.34e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 20 of 20, open x 0 (y 0), words 1122019, tries 1835350, tests 1.01e+09, 13s; level nodes/left/words 11:20/0/56101 cycles walk 1.51e+10 filter 5.31e+10 pairs 12
+FIN T 21: x 0, open 0
+FINAL dist 11 part 1/60 FIN T 21: x 0, open 0
+== distance 11 part 2/60
+T 21 dx 11: classes 966108, here 18858, allowance 10 (share of y within it 0.262), nodes 6:446 7:1507 8:4352 9:8434 10:11849 11:18858, 12s
+T23 T 21 dx 11 K 6 part 2/60 complete: x done 18858 of 18858, open x 1350 (y 47421), words 23283414, tries 38942359, tests 1.97e+11, 955s; level nodes/left/words 6:446/678177/65 7:1507/475771/26 8:4352/339163/18 9:8434/242399/16 10:11849/138527/16 11:18858/3/1209 cycles walk 4.9e+11 filter 7.69e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1350 of 1350, open x 13 (y 47), words 3895804, tries 6342144, tests 3.39e+10, 212s; level nodes/left/words 11:1350/0/2886 cycles walk 5.44e+10 filter 1.78e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 13 of 13, open x 0 (y 0), words 524865, tries 850292, tests 6.22e+08, 9s; level nodes/left/words 11:13/0/40374 cycles walk 5.86e+09 filter 3.48e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 2/60 FIN T 21: x 0, open 0
+== distance 11 part 3/60
+T 21 dx 11: classes 966108, here 17084, allowance 10 (share of y within it 0.262), nodes 6:470 7:1571 8:4242 9:7883 10:10862 11:17084, 7s
+T23 T 21 dx 11 K 6 part 3/60 complete: x done 17084 of 17084, open x 1509 (y 32892), words 23356938, tries 38731307, tests 2.07e+11, 671s; level nodes/left/words 6:470/715908/63 7:1571/514334/24 8:4242/384398/18 9:7883/270534/16 10:10862/148655/16 11:17084/2/1341 cycles walk 3.03e+11 filter 5.69e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1509 of 1509, open x 12 (y 17), words 4359447, tries 7076451, tests 3.85e+10, 228s; level nodes/left/words 11:1509/0/2889 cycles walk 5.28e+10 filter 1.98e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 12 of 12, open x 0 (y 0), words 539961, tries 828767, tests 5.88e+08, 8s; level nodes/left/words 11:12/0/44997 cycles walk 5.57e+09 filter 2.81e+10 pairs 8
+FIN T 21: x 0, open 0
+FINAL dist 11 part 3/60 FIN T 21: x 0, open 0
+== distance 11 part 4/60
+T 21 dx 11: classes 966108, here 14766, allowance 10 (share of y within it 0.262), nodes 6:423 7:1409 8:3668 9:6882 10:9379 11:14766, 7s
+T23 T 21 dx 11 K 6 part 4/60 complete: x done 14766 of 14766, open x 1089 (y 16315), words 18758630, tries 31270066, tests 1.67e+11, 562s; level nodes/left/words 6:423/679388/67 7:1409/485252/25 8:3668/355268/18 9:6882/244709/16 10:9379/134248/16 11:14766/1/1244 cycles walk 2.37e+11 filter 4.74e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1089 of 1089, open x 15 (y 43), words 3701335, tries 6025318, tests 2.9e+10, 165s; level nodes/left/words 11:1089/0/3399 cycles walk 4.27e+10 filter 1.41e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 15 of 15, open x 0 (y 0), words 426149, tries 708208, tests 6.89e+08, 9s; level nodes/left/words 11:15/0/28410 cycles walk 4.29e+09 filter 3.55e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 4/60 FIN T 21: x 0, open 0
+== distance 11 part 5/60
+T 21 dx 11: classes 966108, here 10624, allowance 10 (share of y within it 0.262), nodes 6:377 7:1249 8:3132 9:5358 10:7004 11:10624, 7s
+T23 T 21 dx 11 K 6 part 5/60 complete: x done 10624 of 10624, open x 790 (y 14554), words 13582944, tries 22698684, tests 1.37e+11, 462s; level nodes/left/words 6:377/679448/67 7:1249/487093/22 8:3132/351841/17 9:5358/250545/16 10:7004/137396/16 11:10624/1/1249 cycles walk 1.71e+11 filter 3.89e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 790 of 790, open x 6 (y 10), words 2219537, tries 3685271, tests 2.01e+10, 133s; level nodes/left/words 11:790/0/2810 cycles walk 3.13e+10 filter 1.13e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 6 of 6, open x 0 (y 0), words 355851, tries 518850, tests 2.87e+08, 7s; level nodes/left/words 11:6/0/59308 cycles walk 2.92e+09 filter 1.7e+10 pairs 4
+FIN T 21: x 0, open 0
+FINAL dist 11 part 5/60 FIN T 21: x 0, open 0
+== distance 11 part 6/60
+T 21 dx 11: classes 966108, here 21218, allowance 10 (share of y within it 0.262), nodes 6:488 7:1716 8:4726 9:9341 10:13249 11:21218, 9s
+T23 T 21 dx 11 K 6 part 6/60 complete: x done 21218 of 21218, open x 1954 (y 44271), words 29898306, tries 49507608, tests 2.31e+11, 806s; level nodes/left/words 6:488/705637/65 7:1716/506233/25 8:4726/372058/18 9:9341/257558/16 10:13249/143555/16 11:21218/2/1384 cycles walk 3.86e+11 filter 6.65e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1954 of 1954, open x 21 (y 82), words 5558701, tries 9040896, tests 4.92e+10, 332s; level nodes/left/words 11:1954/0/2845 cycles walk 8.72e+10 filter 2.88e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 21 of 21, open x 0 (y 0), words 552219, tries 879119, tests 8.16e+08, 10s; level nodes/left/words 11:21/0/26296 cycles walk 5.78e+09 filter 4.55e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 6/60 FIN T 21: x 0, open 0
+== distance 11 part 7/60
+T 21 dx 11: classes 966108, here 19014, allowance 10 (share of y within it 0.262), nodes 6:451 7:1572 8:4279 9:8408 10:11914 11:19014, 7s
+T23 T 21 dx 11 K 6 part 7/60 complete: x done 19014 of 19014, open x 1586 (y 37135), words 25870958, tries 43066219, tests 2.09e+11, 762s; level nodes/left/words 6:451/699692/66 7:1572/493755/25 8:4279/362615/18 9:8408/257245/17 10:11914/145559/16 11:19014/2/1335 cycles walk 4.08e+11 filter 6.43e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1586 of 1586, open x 30 (y 292), words 5887136, tries 9612017, tests 4.42e+10, 264s; level nodes/left/words 11:1586/0/3712 cycles walk 7.38e+10 filter 2.29e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 30 of 30, open x 0 (y 0), words 1541231, tries 2485005, tests 1.64e+09, 16s; level nodes/left/words 11:30/0/51374 cycles walk 1.71e+10 filter 8.32e+10 pairs 12
+FIN T 21: x 0, open 0
+FINAL dist 11 part 7/60 FIN T 21: x 0, open 0
+== distance 11 part 8/60
+T 21 dx 11: classes 966108, here 18804, allowance 10 (share of y within it 0.262), nodes 6:460 7:1581 8:4307 9:8377 10:11784 11:18804, 8s
+T23 T 21 dx 11 K 6 part 8/60 complete: x done 18804 of 18804, open x 1562 (y 28861), words 25029201, tries 41597048, tests 2.08e+11, 726s; level nodes/left/words 6:460/700260/60 7:1581/499879/24 8:4307/366404/18 9:8377/261671/16 10:11784/145757/16 11:18804/2/1306 cycles walk 3.33e+11 filter 5.95e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1562 of 1562, open x 36 (y 77), words 5958850, tries 9584591, tests 4.14e+10, 250s; level nodes/left/words 11:1562/0/3815 cycles walk 7.63e+10 filter 2.15e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 36 of 36, open x 1 (y 1), words 1772383, tries 2801160, tests 1.59e+09, 17s; level nodes/left/words 11:36/0/49233 cycles walk 1.94e+10 filter 8.91e+10 pairs 11
+x 165443465 dist 11 words 20946 labelling 601: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 8/60 FIN T 21: x 1, open 0
+== distance 11 part 9/60
+T 21 dx 11: classes 966108, here 15479, allowance 10 (share of y within it 0.262), nodes 6:392 7:1398 8:3617 9:6961 10:9801 11:15479, 7s
+T23 T 21 dx 11 K 6 part 9/60 complete: x done 15479 of 15479, open x 1172 (y 15379), words 20433573, tries 34069871, tests 1.7e+11, 808s; level nodes/left/words 6:392/699172/65 7:1398/498944/24 8:3617/359474/18 9:6961/249697/16 10:9801/139724/16 11:15479/1/1294 cycles walk 3.95e+11 filter 6.86e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1172 of 1172, open x 21 (y 206), words 4068455, tries 6582226, tests 3e+10, 309s; level nodes/left/words 11:1172/0/3471 cycles walk 9.39e+10 filter 2.64e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 21 of 21, open x 2 (y 3), words 1624339, tries 2737649, tests 1.14e+09, 24s; level nodes/left/words 11:21/1/77349 cycles walk 3.4e+10 filter 1.05e+11 pairs 80
+x 165514159 dist 11 words 24687 labelling 1849: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331257452 dist 11 words 38674 labelling 1820: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 2, open 0
+FINAL dist 11 part 9/60 FIN T 21: x 2, open 0
+== distance 11 part 10/60
+T 21 dx 11: classes 966108, here 14039, allowance 10 (share of y within it 0.262), nodes 6:434 7:1440 8:3641 9:6630 10:9049 11:14039, 11s
+T23 T 21 dx 11 K 6 part 10/60 complete: x done 14039 of 14039, open x 1245 (y 15330), words 19283445, tries 32056492, tests 1.65e+11, 914s; level nodes/left/words 6:434/669306/60 7:1440/472994/23 8:3641/347770/18 9:6630/246984/16 10:9049/137409/16 11:14039/1/1346 cycles walk 4.05e+11 filter 7.77e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1245 of 1245, open x 12 (y 27), words 3568632, tries 5830299, tests 3.09e+10, 268s; level nodes/left/words 11:1245/0/2866 cycles walk 6.76e+10 filter 2.31e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 12 of 12, open x 0 (y 0), words 531666, tries 935881, tests 6.03e+08, 12s; level nodes/left/words 11:12/0/44306 cycles walk 1.03e+10 filter 4.75e+10 pairs 8
+FIN T 21: x 0, open 0
+FINAL dist 11 part 10/60 FIN T 21: x 0, open 0
+== distance 11 part 11/60
+T 21 dx 11: classes 966108, here 12675, allowance 10 (share of y within it 0.262), nodes 6:395 7:1228 8:3123 9:5865 10:8085 11:12675, 9s
+T23 T 21 dx 11 K 6 part 11/60 complete: x done 12675 of 12675, open x 1186 (y 16571), words 18277849, tries 30396543, tests 1.55e+11, 849s; level nodes/left/words 6:395/696441/59 7:1228/494175/22 8:3123/363180/18 9:5865/261400/16 10:8085/148287/16 11:12675/1/1416 cycles walk 3.93e+11 filter 7.2e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1186 of 1186, open x 13 (y 43), words 3633454, tries 5895382, tests 3.05e+10, 274s; level nodes/left/words 11:1186/0/3064 cycles walk 7.12e+10 filter 2.34e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 13 of 13, open x 0 (y 0), words 625875, tries 1031031, tests 5.5e+08, 13s; level nodes/left/words 11:13/0/48144 cycles walk 1.02e+10 filter 4.62e+10 pairs 4
+FIN T 21: x 0, open 0
+FINAL dist 11 part 11/60 FIN T 21: x 0, open 0
+== distance 11 part 12/60
+T 21 dx 11: classes 966108, here 14389, allowance 10 (share of y within it 0.262), nodes 6:417 7:1422 8:3693 9:6753 10:9243 11:14389, 12s
+T23 T 21 dx 11 K 6 part 12/60 complete: x done 14389 of 14389, open x 1238 (y 19026), words 18901927, tries 31430660, tests 1.63e+11, 800s; level nodes/left/words 6:417/670921/66 7:1422/484307/24 8:3693/353635/18 9:6753/244393/16 10:9243/133456/16 11:14389/1/1287 cycles walk 3.69e+11 filter 6.7e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1238 of 1238, open x 24 (y 358), words 4219755, tries 6834987, tests 3.18e+10, 190s; level nodes/left/words 11:1238/0/3409 cycles walk 5.13e+10 filter 1.63e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 24 of 24, open x 1 (y 17), words 1104237, tries 2342803, tests 1.03e+09, 14s; level nodes/left/words 11:24/2/46010 cycles walk 1.83e+10 filter 6.31e+10 pairs 109
+x 331257445 dist 11 words 14151 labelling 1963: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 12/60 FIN T 21: x 1, open 0
+== distance 11 part 13/60
+T 21 dx 11: classes 966108, here 17922, allowance 10 (share of y within it 0.262), nodes 6:479 7:1549 8:4132 9:8152 10:11307 11:17922, 6s
+T23 T 21 dx 11 K 6 part 13/60 complete: x done 17922 of 17922, open x 1567 (y 29721), words 24972298, tries 41490486, tests 2.12e+11, 728s; level nodes/left/words 6:479/705989/62 7:1549/498850/24 8:4132/371965/18 9:8152/270653/16 10:11307/155552/16 11:17922/2/1368 cycles walk 3.13e+11 filter 5.79e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1567 of 1567, open x 26 (y 94), words 5307570, tries 8605047, tests 4.04e+10, 254s; level nodes/left/words 11:1567/0/3387 cycles walk 7.1e+10 filter 2.18e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 26 of 26, open x 0 (y 0), words 1496386, tries 2391614, tests 1.13e+09, 13s; level nodes/left/words 11:26/0/57553 cycles walk 1.64e+10 filter 5.84e+10 pairs 8
+FIN T 21: x 0, open 0
+FINAL dist 11 part 13/60 FIN T 21: x 0, open 0
+== distance 11 part 14/60
+T 21 dx 11: classes 966108, here 17856, allowance 10 (share of y within it 0.262), nodes 6:460 7:1594 8:4354 9:8222 10:11436 11:17856, 7s
+T23 T 21 dx 11 K 6 part 14/60 complete: x done 17856 of 17856, open x 1495 (y 29358), words 24062216, tries 39890243, tests 2.19e+11, 704s; level nodes/left/words 6:460/709468/64 7:1594/506315/24 8:4354/384709/18 9:8222/285451/16 10:11436/161229/16 11:17856/2/1321 cycles walk 3.09e+11 filter 5.89e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1495 of 1495, open x 19 (y 74), words 4461059, tries 7269699, tests 3.9e+10, 210s; level nodes/left/words 11:1495/0/2984 cycles walk 4.86e+10 filter 1.81e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 19 of 19, open x 1 (y 6), words 1139275, tries 2001212, tests 8.87e+08, 11s; level nodes/left/words 11:19/1/59962 cycles walk 1.51e+10 filter 5.16e+10 pairs 57
+x 165443803 dist 11 words 18283 labelling 349: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 14/60 FIN T 21: x 1, open 0
+== distance 11 part 15/60
+T 21 dx 11: classes 966108, here 17521, allowance 10 (share of y within it 0.262), nodes 6:486 7:1708 8:4449 9:8257 10:11327 11:17521, 7s
+T23 T 21 dx 11 K 6 part 15/60 complete: x done 17521 of 17521, open x 1554 (y 48150), words 23956495, tries 39833790, tests 1.99e+11, 652s; level nodes/left/words 6:486/660708/63 7:1708/473788/24 8:4449/346748/18 9:8257/245213/16 10:11327/137627/16 11:17521/3/1340 cycles walk 2.89e+11 filter 5.51e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1554 of 1554, open x 26 (y 189), words 4771893, tries 7731809, tests 4.02e+10, 228s; level nodes/left/words 11:1554/0/3071 cycles walk 5.6e+10 filter 1.97e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 26 of 26, open x 3 (y 5), words 2187397, tries 3792082, tests 1.18e+09, 14s; level nodes/left/words 11:26/1/84131 cycles walk 2.09e+10 filter 6.54e+10 pairs 102
+x 165443136 dist 11 words 31388 labelling 1178: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165487946 dist 11 words 19645 labelling 2018: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 253873275 dist 11 words 43644 labelling 622: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 3, open 0
+FINAL dist 11 part 15/60 FIN T 21: x 3, open 0
+== distance 11 part 16/60
+T 21 dx 11: classes 966108, here 20735, allowance 10 (share of y within it 0.262), nodes 6:458 7:1686 8:4768 9:9334 10:13073 11:20735, 7s
+T23 T 21 dx 11 K 6 part 16/60 complete: x done 20735 of 20735, open x 1587 (y 27868), words 26873519, tries 44680249, tests 2.24e+11, 711s; level nodes/left/words 6:458/670217/67 7:1686/484598/26 8:4768/357907/18 9:9334/257872/16 10:13073/146313/16 11:20735/1/1270 cycles walk 3.33e+11 filter 5.97e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1587 of 1587, open x 26 (y 243), words 5405343, tries 8804455, tests 4.22e+10, 244s; level nodes/left/words 11:1587/0/3406 cycles walk 6.5e+10 filter 2.1e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 26 of 26, open x 1 (y 1), words 1187183, tries 1947666, tests 1.21e+09, 11s; level nodes/left/words 11:26/0/45661 cycles walk 1.14e+10 filter 5.18e+10 pairs 6
+x 165481455 dist 11 words 28636 labelling 1755: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 16/60 FIN T 21: x 1, open 0
+== distance 11 part 17/60
+T 21 dx 11: classes 966108, here 16331, allowance 10 (share of y within it 0.262), nodes 6:424 7:1452 8:3947 9:7495 10:10376 11:16331, 7s
+T23 T 21 dx 11 K 6 part 17/60 complete: x done 16331 of 16331, open x 1476 (y 29734), words 22853753, tries 37954209, tests 1.95e+11, 656s; level nodes/left/words 6:424/695193/65 7:1452/496938/25 8:3947/373049/18 9:7495/271452/17 10:10376/152429/16 11:16331/2/1373 cycles walk 2.83e+11 filter 5.41e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1476 of 1476, open x 29 (y 130), words 4823734, tries 7822881, tests 3.79e+10, 219s; level nodes/left/words 11:1476/0/3268 cycles walk 5.71e+10 filter 1.89e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 29 of 29, open x 0 (y 0), words 1457932, tries 2364662, tests 1.5e+09, 14s; level nodes/left/words 11:29/0/50274 cycles walk 1.54e+10 filter 7.6e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 17/60 FIN T 21: x 0, open 0
+== distance 11 part 18/60
+T 21 dx 11: classes 966108, here 17675, allowance 10 (share of y within it 0.262), nodes 6:458 7:1585 8:4154 9:7987 10:11154 11:17675, 6s
+T23 T 21 dx 11 K 6 part 18/60 complete: x done 17675 of 17675, open x 1203 (y 38777), words 21734804, tries 36338493, tests 1.95e+11, 593s; level nodes/left/words 6:458/708028/63 7:1585/508268/25 8:4154/366731/18 9:7987/249092/17 10:11149/136905/16 11:17652/2/1205 cycles walk 2.48e+11 filter 5.02e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1203 of 1203, open x 25 (y 352), words 4024578, tries 6538424, tests 3.14e+10, 177s; level nodes/left/words 11:1203/0/3345 cycles walk 4.81e+10 filter 1.52e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 25 of 25, open x 3 (y 9), words 1846158, tries 3222624, tests 1.71e+09, 17s; level nodes/left/words 11:25/1/73846 cycles walk 2.2e+10 filter 9.1e+10 pairs 92
+x 165447265 dist 11 words 16509 labelling 349: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165469575 dist 11 words 23484 labelling 2004: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331259305 dist 11 words 12246 labelling 1771: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 3, open 0
+FINAL dist 11 part 18/60 FIN T 21: x 3, open 0
+== distance 11 part 19/60
+T 21 dx 11: classes 966108, here 16692, allowance 10 (share of y within it 0.262), nodes 6:418 7:1438 8:3923 9:7564 10:10516 11:16692, 6s
+T23 T 21 dx 11 K 6 part 19/60 complete: x done 16692 of 16692, open x 1319 (y 18375), words 22132768, tries 36837140, tests 1.91e+11, 622s; level nodes/left/words 6:418/692127/65 7:1438/493002/24 8:3923/363780/18 9:7564/266364/17 10:10516/153537/16 11:16692/1/1300 cycles walk 2.95e+11 filter 5.26e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1319 of 1319, open x 11 (y 27), words 3260669, tries 5336531, tests 3.28e+10, 185s; level nodes/left/words 11:1319/0/2472 cycles walk 3.91e+10 filter 1.61e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 11 of 11, open x 1 (y 1), words 591388, tries 967131, tests 4.91e+08, 8s; level nodes/left/words 11:11/0/53763 cycles walk 5.51e+09 filter 2.69e+10 pairs 6
+x 165533927 dist 11 words 32370 labelling 1533: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 19/60 FIN T 21: x 1, open 0
+== distance 11 part 20/60
+T 21 dx 11: classes 966108, here 14661, allowance 10 (share of y within it 0.262), nodes 6:445 7:1529 8:3925 9:7095 10:9510 11:14661, 7s
+T23 T 21 dx 11 K 6 part 20/60 complete: x done 14661 of 14661, open x 1266 (y 18976), words 20204566, tries 33592294, tests 1.9e+11, 564s; level nodes/left/words 6:445/710529/64 7:1529/520695/22 8:3925/390494/17 9:7095/285549/16 10:9510/156174/16 11:14661/1/1351 cycles walk 2.37e+11 filter 4.76e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1266 of 1266, open x 12 (y 37), words 3485904, tries 5644207, tests 3.16e+10, 176s; level nodes/left/words 11:1266/0/2753 cycles walk 4e+10 filter 1.52e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 12 of 12, open x 0 (y 0), words 417348, tries 627553, tests 5.66e+08, 8s; level nodes/left/words 11:12/0/34779 cycles walk 3.55e+09 filter 2.73e+10 pairs 4
+FIN T 21: x 0, open 0
+FINAL dist 11 part 20/60 FIN T 21: x 0, open 0
+== distance 11 part 21/60
+T 21 dx 11: classes 966108, here 12822, allowance 10 (share of y within it 0.262), nodes 6:402 7:1394 8:3508 9:6238 10:8361 11:12822, 6s
+T23 T 21 dx 11 K 6 part 21/60 complete: x done 12822 of 12822, open x 838 (y 9032), words 15919634, tries 26619432, tests 1.57e+11, 504s; level nodes/left/words 6:402/694637/63 7:1394/507473/23 8:3508/373082/17 9:6238/255970/16 10:8361/137788/16 11:12822/1/1214 cycles walk 1.97e+11 filter 4.31e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 838 of 838, open x 6 (y 8), words 2353144, tries 3854854, tests 2.11e+10, 135s; level nodes/left/words 11:838/0/2808 cycles walk 3.19e+10 filter 1.15e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 6 of 6, open x 0 (y 0), words 54713, tries 98514, tests 1.95e+08, 6s; level nodes/left/words 11:6/0/9119 cycles walk 6.62e+08 filter 1.14e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 21/60 FIN T 21: x 0, open 0
+== distance 11 part 22/60
+T 21 dx 11: classes 966108, here 15316, allowance 10 (share of y within it 0.262), nodes 6:414 7:1444 8:4029 9:7290 10:9866 11:15316, 9s
+T23 T 21 dx 11 K 6 part 22/60 complete: x done 15316 of 15316, open x 1018 (y 10769), words 19099324, tries 31873463, tests 1.75e+11, 563s; level nodes/left/words 6:414/671352/66 7:1444/490203/25 8:4029/356961/18 9:7290/256522/16 10:9866/141595/16 11:15316/1/1220 cycles walk 2.4e+11 filter 4.74e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1018 of 1018, open x 12 (y 76), words 2752589, tries 4521820, tests 2.56e+10, 137s; level nodes/left/words 11:1018/0/2704 cycles walk 2.94e+10 filter 1.17e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 12 of 12, open x 1 (y 1), words 722082, tries 1145205, tests 5.55e+08, 9s; level nodes/left/words 11:12/0/60174 cycles walk 8.91e+09 filter 3.02e+10 pairs 8
+x 331256498 dist 11 words 19876 labelling 685: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 22/60 FIN T 21: x 1, open 0
+== distance 11 part 23/60
+T 21 dx 11: classes 966108, here 16355, allowance 10 (share of y within it 0.262), nodes 6:429 7:1475 8:3944 9:7511 10:10425 11:16355, 7s
+T23 T 21 dx 11 K 6 part 23/60 complete: x done 16355 of 16355, open x 1434 (y 25320), words 22400579, tries 37284679, tests 1.94e+11, 576s; level nodes/left/words 6:429/700220/62 7:1475/503655/25 8:3944/371041/18 9:7511/265716/16 10:10425/150865/16 11:16355/2/1343 cycles walk 2.43e+11 filter 4.77e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1434 of 1434, open x 18 (y 50), words 4845204, tries 7904434, tests 3.91e+10, 217s; level nodes/left/words 11:1434/0/3379 cycles walk 5.32e+10 filter 1.88e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 18 of 18, open x 0 (y 0), words 578696, tries 910500, tests 9.07e+08, 9s; level nodes/left/words 11:18/0/32150 cycles walk 4.64e+09 filter 3.58e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 23/60 FIN T 21: x 0, open 0
+== distance 11 part 24/60
+T 21 dx 11: classes 966108, here 14933, allowance 10 (share of y within it 0.262), nodes 6:404 7:1356 8:3457 9:6710 10:9451 11:14933, 7s
+T23 T 21 dx 11 K 6 part 24/60 complete: x done 14933 of 14933, open x 1341 (y 41607), words 20982953, tries 34918635, tests 1.8e+11, 547s; level nodes/left/words 6:404/717049/60 7:1356/525594/25 8:3457/390198/18 9:6710/277853/16 10:9451/156176/16 11:14933/3/1379 cycles walk 2.5e+11 filter 4.64e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1341 of 1341, open x 25 (y 165), words 4519260, tries 7360083, tests 3.45e+10, 193s; level nodes/left/words 11:1341/0/3370 cycles walk 5.12e+10 filter 1.66e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 25 of 25, open x 1 (y 1), words 1487406, tries 2440919, tests 1.2e+09, 14s; level nodes/left/words 11:25/0/59496 cycles walk 1.72e+10 filter 6.63e+10 pairs 46
+x 165443825 dist 11 words 19991 labelling 829: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 24/60 FIN T 21: x 1, open 0
+== distance 11 part 25/60
+T 21 dx 11: classes 966108, here 11900, allowance 10 (share of y within it 0.262), nodes 6:384 7:1288 8:3164 9:5612 10:7612 11:11900, 6s
+T23 T 21 dx 11 K 6 part 25/60 complete: x done 11900 of 11900, open x 1047 (y 23521), words 16350073, tries 27322458, tests 1.57e+11, 484s; level nodes/left/words 6:384/694939/61 7:1288/509361/22 8:3164/384877/18 9:5612/281372/16 10:7612/157539/16 11:11900/2/1347 cycles walk 1.96e+11 filter 4.1e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1047 of 1047, open x 12 (y 17), words 3073779, tries 5001787, tests 2.68e+10, 150s; level nodes/left/words 11:1047/0/2936 cycles walk 3.51e+10 filter 1.29e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 12 of 12, open x 0 (y 0), words 242541, tries 380263, tests 4.37e+08, 5s; level nodes/left/words 11:12/0/20212 cycles walk 2.34e+09 filter 1.83e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 25/60 FIN T 21: x 0, open 0
+== distance 11 part 26/60
+T 21 dx 11: classes 966108, here 10821, allowance 10 (share of y within it 0.262), nodes 6:380 7:1192 8:2946 9:5224 10:7034 11:10821, 7s
+T23 T 21 dx 11 K 6 part 26/60 complete: x done 10821 of 10821, open x 759 (y 21566), words 13383334, tries 22427100, tests 1.38e+11, 469s; level nodes/left/words 6:380/674236/60 7:1192/497336/22 8:2946/361244/18 9:5224/260247/16 10:7034/145216/16 11:10821/2/1209 cycles walk 1.81e+11 filter 4.02e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 759 of 759, open x 15 (y 55), words 2856653, tries 4675081, tests 2.11e+10, 141s; level nodes/left/words 11:759/0/3764 cycles walk 4.28e+10 filter 1.19e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 15 of 15, open x 0 (y 0), words 489029, tries 743665, tests 7.7e+08, 10s; level nodes/left/words 11:15/0/32602 cycles walk 6.23e+09 filter 4.28e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 26/60 FIN T 21: x 0, open 0
+== distance 11 part 27/60
+T 21 dx 11: classes 966108, here 18014, allowance 10 (share of y within it 0.262), nodes 6:441 7:1591 8:4383 9:8413 10:11648 11:18014, 8s
+T23 T 21 dx 11 K 6 part 27/60 complete: x done 18014 of 18014, open x 952 (y 7929), words 20527480, tries 34503848, tests 1.98e+11, 648s; level nodes/left/words 6:441/694270/70 7:1591/490541/24 8:4383/351898/18 9:8413/251134/16 10:11648/139328/16 11:18014/0/1113 cycles walk 2.61e+11 filter 5.34e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 952 of 952, open x 5 (y 18), words 2635107, tries 4304280, tests 2.5e+10, 144s; level nodes/left/words 11:952/0/2768 cycles walk 3.16e+10 filter 1.24e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 5 of 5, open x 0 (y 0), words 165747, tries 265536, tests 2.74e+08, 7s; level nodes/left/words 11:5/0/33149 cycles walk 1.85e+09 filter 1.3e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 27/60 FIN T 21: x 0, open 0
+== distance 11 part 28/60
+T 21 dx 11: classes 966108, here 12893, allowance 10 (share of y within it 0.262), nodes 6:430 7:1419 8:3622 9:6418 10:8567 11:12893, 7s
+T23 T 21 dx 11 K 6 part 28/60 complete: x done 12893 of 12893, open x 1025 (y 14594), words 17410977, tries 29026884, tests 1.72e+11, 546s; level nodes/left/words 6:430/711208/58 7:1419/509567/24 8:3622/380417/17 9:6418/277566/16 10:8567/153976/16 11:12893/1/1322 cycles walk 2.12e+11 filter 4.65e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1025 of 1025, open x 14 (y 39), words 2984286, tries 4821041, tests 2.57e+10, 148s; level nodes/left/words 11:1025/0/2911 cycles walk 3.46e+10 filter 1.27e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 14 of 14, open x 0 (y 0), words 616878, tries 928859, tests 5.98e+08, 9s; level nodes/left/words 11:14/0/44063 cycles walk 6.09e+09 filter 3.27e+10 pairs 4
+FIN T 21: x 0, open 0
+FINAL dist 11 part 28/60 FIN T 21: x 0, open 0
+== distance 11 part 29/60
+T 21 dx 11: classes 966108, here 15632, allowance 10 (share of y within it 0.262), nodes 6:425 7:1412 8:3797 9:7144 10:9900 11:15632, 7s
+T23 T 21 dx 11 K 6 part 29/60 complete: x done 15632 of 15632, open x 1178 (y 18496), words 20463643, tries 34082711, tests 1.79e+11, 599s; level nodes/left/words 6:425/685545/66 7:1412/497834/24 8:3797/363893/18 9:7144/257870/16 10:9900/142618/16 11:15632/1/1283 cycles walk 2.46e+11 filter 5.04e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1178 of 1178, open x 10 (y 22), words 3008658, tries 4891187, tests 2.91e+10, 172s; level nodes/left/words 11:1178/0/2554 cycles walk 3.78e+10 filter 1.48e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 10 of 10, open x 0 (y 0), words 337603, tries 494788, tests 4.61e+08, 7s; level nodes/left/words 11:10/0/33760 cycles walk 2.92e+09 filter 2.52e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 29/60 FIN T 21: x 0, open 0
+== distance 11 part 30/60
+T 21 dx 11: classes 966108, here 16557, allowance 10 (share of y within it 0.262), nodes 6:451 7:1576 8:4143 9:7740 10:10625 11:16557, 7s
+T23 T 21 dx 11 K 6 part 30/60 complete: x done 16557 of 16557, open x 1268 (y 20466), words 21945930, tries 36571717, tests 2.03e+11, 660s; level nodes/left/words 6:451/719477/60 7:1576/516806/25 8:4143/379578/18 9:7740/274142/16 10:10625/154463/16 11:16557/1/1299 cycles walk 2.79e+11 filter 5.58e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1268 of 1268, open x 18 (y 140), words 3892210, tries 6344063, tests 3.28e+10, 202s; level nodes/left/words 11:1268/0/3070 cycles walk 5.07e+10 filter 1.74e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 18 of 18, open x 2 (y 3), words 1286072, tries 2077563, tests 8.33e+08, 12s; level nodes/left/words 11:18/0/71448 cycles walk 1.45e+10 filter 4.73e+10 pairs 26
+x 165501522 dist 11 words 48388 labelling 297: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 156640525 dist 11 words 36859 labelling 1453: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 2, open 0
+FINAL dist 11 part 30/60 FIN T 21: x 2, open 0
+== distance 11 part 31/60
+T 21 dx 11: classes 966108, here 19235, allowance 10 (share of y within it 0.262), nodes 6:432 7:1570 8:4280 9:8423 10:11945 11:19235, 7s
+T23 T 21 dx 11 K 6 part 31/60 complete: x done 19235 of 19235, open x 1774 (y 30693), words 26856899, tries 44490944, tests 2.02e+11, 691s; level nodes/left/words 6:432/680211/74 7:1570/489587/25 8:4280/354503/18 9:8423/250458/17 10:11945/139347/16 11:19235/2/1371 cycles walk 3.42e+11 filter 5.76e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1774 of 1774, open x 14 (y 55), words 4663769, tries 7665332, tests 4.3e+10, 271s; level nodes/left/words 11:1774/0/2629 cycles walk 6.52e+10 filter 2.34e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 14 of 14, open x 1 (y 1), words 756437, tries 1308387, tests 6.19e+08, 11s; level nodes/left/words 11:14/0/54031 cycles walk 1.22e+10 filter 4.26e+10 pairs 11
+x 165479875 dist 11 words 28145 labelling 1021: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 31/60 FIN T 21: x 1, open 0
+== distance 11 part 32/60
+T 21 dx 11: classes 966108, here 15650, allowance 10 (share of y within it 0.262), nodes 6:440 7:1520 8:3960 9:7298 10:9974 11:15650, 9s
+T23 T 21 dx 11 K 6 part 32/60 complete: x done 15650 of 15650, open x 1383 (y 21090), words 21512906, tries 35836146, tests 1.87e+11, 674s; level nodes/left/words 6:440/677675/67 7:1520/507938/22 8:3960/376433/18 9:7298/262870/16 10:9974/145999/16 11:15650/1/1348 cycles walk 2.8e+11 filter 5.34e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1383 of 1383, open x 8 (y 47), words 3253477, tries 5324754, tests 3.3e+10, 195s; level nodes/left/words 11:1383/0/2352 cycles walk 4.24e+10 filter 1.69e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 8 of 8, open x 0 (y 0), words 690168, tries 1137882, tests 4.31e+08, 8s; level nodes/left/words 11:8/0/86271 cycles walk 5.84e+09 filter 2.16e+10 pairs 8
+FIN T 21: x 0, open 0
+FINAL dist 11 part 32/60 FIN T 21: x 0, open 0
+== distance 11 part 33/60
+T 21 dx 11: classes 966108, here 18802, allowance 10 (share of y within it 0.262), nodes 6:515 7:1762 8:4643 9:8692 10:12032 11:18802, 9s
+T23 T 21 dx 11 K 6 part 33/60 complete: x done 18802 of 18802, open x 1478 (y 29290), words 24124587, tries 40157960, tests 2.1e+11, 793s; level nodes/left/words 6:515/683114/62 7:1762/485552/24 8:4643/347612/18 9:8692/244961/16 10:12032/136842/16 11:18802/2/1257 cycles walk 3.54e+11 filter 6.73e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1478 of 1478, open x 26 (y 283), words 4879768, tries 7914110, tests 3.72e+10, 238s; level nodes/left/words 11:1478/0/3302 cycles walk 6.77e+10 filter 2.05e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 26 of 26, open x 3 (y 9), words 1964043, tries 3570655, tests 1.23e+09, 18s; level nodes/left/words 11:26/2/75540 cycles walk 3.15e+10 filter 8.04e+10 pairs 158
+x 165514165 dist 11 words 34917 labelling 123: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165436966 dist 11 words 37703 labelling 1243: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165443183 dist 11 words 19900 labelling 707: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 3, open 0
+FINAL dist 11 part 33/60 FIN T 21: x 3, open 0
+== distance 11 part 34/60
+T 21 dx 11: classes 966108, here 13008, allowance 10 (share of y within it 0.262), nodes 6:396 7:1301 8:3301 9:6048 10:8282 11:13008, 9s
+T23 T 21 dx 11 K 6 part 34/60 complete: x done 13008 of 13008, open x 1081 (y 15450), words 17366405, tries 28929992, tests 1.48e+11, 565s; level nodes/left/words 6:396/687418/62 7:1301/477706/25 8:3301/342115/18 9:6048/241231/16 10:8282/132575/16 11:13008/1/1308 cycles walk 2.56e+11 filter 4.78e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1081 of 1081, open x 8 (y 12), words 3082257, tries 5070572, tests 2.77e+10, 166s; level nodes/left/words 11:1081/0/2851 cycles walk 3.77e+10 filter 1.42e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 8 of 8, open x 0 (y 0), words 288252, tries 505365, tests 3.14e+08, 6s; level nodes/left/words 11:8/0/36032 cycles walk 2.38e+09 filter 1.49e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 34/60 FIN T 21: x 0, open 0
+== distance 11 part 35/60
+T 21 dx 11: classes 966108, here 17607, allowance 10 (share of y within it 0.262), nodes 6:456 7:1544 8:4100 9:7959 10:11129 11:17607, 7s
+T23 T 21 dx 11 K 6 part 35/60 complete: x done 17607 of 17607, open x 1589 (y 22656), words 24682514, tries 40981845, tests 2.02e+11, 667s; level nodes/left/words 6:456/694189/64 7:1544/499278/24 8:4100/360347/18 9:7959/262114/16 10:11129/150049/16 11:17607/1/1376 cycles walk 3.14e+11 filter 5.65e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1589 of 1589, open x 11 (y 32), words 4705214, tries 7692735, tests 4.12e+10, 259s; level nodes/left/words 11:1589/0/2961 cycles walk 6.28e+10 filter 2.24e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 11 of 11, open x 0 (y 0), words 141203, tries 226930, tests 4.82e+08, 7s; level nodes/left/words 11:11/0/12837 cycles walk 1.64e+09 filter 2.66e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 35/60 FIN T 21: x 0, open 0
+== distance 11 part 36/60
+T 21 dx 11: classes 966108, here 18239, allowance 10 (share of y within it 0.262), nodes 6:438 7:1498 8:4020 9:7890 10:11261 11:18239, 10s
+T23 T 21 dx 11 K 6 part 36/60 complete: x done 18239 of 18239, open x 1721 (y 33965), words 25835862, tries 42705115, tests 2.04e+11, 719s; level nodes/left/words 6:438/678045/64 7:1498/494368/24 8:4020/359862/19 9:7890/263549/17 10:11261/156313/16 11:18239/2/1392 cycles walk 3.38e+11 filter 5.97e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1721 of 1721, open x 19 (y 49), words 5157300, tries 8379940, tests 4.41e+10, 261s; level nodes/left/words 11:1721/0/2997 cycles walk 6.36e+10 filter 2.26e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 19 of 19, open x 0 (y 0), words 853284, tries 1374439, tests 7.92e+08, 10s; level nodes/left/words 11:19/0/44910 cycles walk 1.04e+10 filter 4.4e+10 pairs 20
+FIN T 21: x 0, open 0
+FINAL dist 11 part 36/60 FIN T 21: x 0, open 0
+== distance 11 part 37/60
+T 21 dx 11: classes 966108, here 15045, allowance 10 (share of y within it 0.262), nodes 6:455 7:1484 8:3800 9:7035 10:9598 11:15045, 7s
+T23 T 21 dx 11 K 6 part 37/60 complete: x done 15045 of 15045, open x 1397 (y 37025), words 21228229, tries 35293906, tests 1.84e+11, 664s; level nodes/left/words 6:455/713282/58 7:1484/511963/23 8:3800/368693/18 9:7035/261067/16 10:9598/149006/16 11:15045/2/1384 cycles walk 2.9e+11 filter 5.57e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1397 of 1397, open x 14 (y 133), words 3913897, tries 6326941, tests 3.43e+10, 230s; level nodes/left/words 11:1397/0/2802 cycles walk 5.86e+10 filter 1.98e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 14 of 14, open x 0 (y 0), words 907851, tries 1472165, tests 7.82e+08, 10s; level nodes/left/words 11:14/0/64846 cycles walk 1.02e+10 filter 4.03e+10 pairs 12
+FIN T 21: x 0, open 0
+FINAL dist 11 part 37/60 FIN T 21: x 0, open 0
+== distance 11 part 38/60
+T 21 dx 11: classes 966108, here 14098, allowance 10 (share of y within it 0.262), nodes 6:446 7:1478 8:3740 9:6698 10:9081 11:14098, 7s
+T23 T 21 dx 11 K 6 part 38/60 complete: x done 14098 of 14098, open x 1018 (y 18856), words 18056471, tries 30201216, tests 1.75e+11, 592s; level nodes/left/words 6:446/727877/62 7:1478/508803/23 8:3740/373848/18 9:6698/263146/16 10:9081/143283/16 11:14098/1/1253 cycles walk 2.36e+11 filter 5.04e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1018 of 1018, open x 13 (y 77), words 3041842, tries 5031117, tests 2.59e+10, 151s; level nodes/left/words 11:1018/0/2988 cycles walk 3.77e+10 filter 1.3e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 13 of 13, open x 0 (y 0), words 593103, tries 1009484, tests 5.42e+08, 8s; level nodes/left/words 11:13/0/45623 cycles walk 5.21e+09 filter 2.96e+10 pairs 8
+FIN T 21: x 0, open 0
+FINAL dist 11 part 38/60 FIN T 21: x 0, open 0
+== distance 11 part 39/60
+T 21 dx 11: classes 966108, here 16782, allowance 10 (share of y within it 0.262), nodes 6:455 7:1530 8:4138 9:7701 10:10568 11:16782, 7s
+T23 T 21 dx 11 K 6 part 39/60 complete: x done 16782 of 16782, open x 1361 (y 17770), words 22361076, tries 37235565, tests 1.85e+11, 657s; level nodes/left/words 6:455/681099/68 7:1530/492258/24 8:4138/350336/18 9:7701/242913/16 10:10568/134739/16 11:16782/1/1306 cycles walk 2.81e+11 filter 5.33e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1361 of 1361, open x 19 (y 37), words 4183878, tries 6822707, tests 3.52e+10, 231s; level nodes/left/words 11:1361/0/3074 cycles walk 6.03e+10 filter 1.99e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 19 of 19, open x 0 (y 0), words 519803, tries 812073, tests 6.56e+08, 10s; level nodes/left/words 11:19/0/27358 cycles walk 7.05e+09 filter 3.98e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 39/60 FIN T 21: x 0, open 0
+== distance 11 part 40/60
+T 21 dx 11: classes 966108, here 19834, allowance 10 (share of y within it 0.262), nodes 6:464 7:1597 8:4397 9:8703 10:12408 11:19834, 9s
+T23 T 21 dx 11 K 6 part 40/60 complete: x done 19834 of 19834, open x 1629 (y 64689), words 25508591, tries 42677439, tests 2.13e+11, 749s; level nodes/left/words 6:464/694606/66 7:1597/494436/26 8:4397/360824/18 9:8703/253284/17 10:12408/140521/16 11:19834/3/1261 cycles walk 3.59e+11 filter 6.35e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1629 of 1629, open x 41 (y 238), words 6374244, tries 10357742, tests 4.47e+10, 279s; level nodes/left/words 11:1629/0/3913 cycles walk 8.51e+10 filter 2.4e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 41 of 41, open x 3 (y 8), words 2323582, tries 4163126, tests 2.13e+09, 24s; level nodes/left/words 11:41/1/56673 cycles walk 4.01e+10 filter 1.31e+11 pairs 114
+x 165494637 dist 11 words 16127 labelling 1421: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165436963 dist 11 words 29576 labelling 997: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165436955 dist 11 words 30193 labelling 979: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 3, open 0
+FINAL dist 11 part 40/60 FIN T 21: x 3, open 0
+== distance 11 part 41/60
+T 21 dx 11: classes 966108, here 13838, allowance 10 (share of y within it 0.262), nodes 6:399 7:1377 8:3558 9:6455 10:8759 11:13838, 6s
+T23 T 21 dx 11 K 6 part 41/60 complete: x done 13838 of 13838, open x 1422 (y 29351), words 19988852, tries 33158382, tests 1.74e+11, 611s; level nodes/left/words 6:399/725292/61 7:1377/519862/23 8:3558/383002/18 9:6455/275618/16 10:8759/154660/16 11:13838/2/1418 cycles walk 2.78e+11 filter 5.15e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1422 of 1422, open x 23 (y 128), words 4273161, tries 6966803, tests 3.75e+10, 229s; level nodes/left/words 11:1422/0/3005 cycles walk 5.5e+10 filter 1.98e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 23 of 23, open x 2 (y 4), words 1625085, tries 2795472, tests 1.46e+09, 15s; level nodes/left/words 11:23/0/70656 cycles walk 2e+10 filter 7.45e+10 pairs 33
+x 331258328 dist 11 words 24977 labelling 967: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 76750667 dist 11 words 49261 labelling 767: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 2, open 0
+FINAL dist 11 part 41/60 FIN T 21: x 2, open 0
+== distance 11 part 42/60
+T 21 dx 11: classes 966108, here 13900, allowance 10 (share of y within it 0.262), nodes 6:415 7:1408 8:3664 9:6635 10:9008 11:13900, 7s
+T23 T 21 dx 11 K 6 part 42/60 complete: x done 13900 of 13900, open x 961 (y 13099), words 17208646, tries 28718094, tests 1.65e+11, 549s; level nodes/left/words 6:415/687923/66 7:1408/485611/23 8:3664/355044/18 9:6635/252049/16 10:9008/138648/16 11:13900/1/1211 cycles walk 2.16e+11 filter 4.66e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 961 of 961, open x 8 (y 12), words 2770538, tries 4531211, tests 2.48e+10, 162s; level nodes/left/words 11:961/0/2883 cycles walk 3.9e+10 filter 1.39e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 8 of 8, open x 0 (y 0), words 170562, tries 281975, tests 3.81e+08, 7s; level nodes/left/words 11:8/0/21320 cycles walk 1.88e+09 filter 2.16e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 42/60 FIN T 21: x 0, open 0
+== distance 11 part 43/60
+T 21 dx 11: classes 966108, here 10432, allowance 10 (share of y within it 0.262), nodes 6:387 7:1281 8:3070 9:5255 10:6849 11:10432, 6s
+T23 T 21 dx 11 K 6 part 43/60 complete: x done 10432 of 10432, open x 1218 (y 114095), words 15424016, tries 25631023, tests 1.53e+11, 427s; level nodes/left/words 6:387/724512/60 7:1281/522057/23 8:3070/384946/17 9:5255/279049/16 10:6849/155758/16 11:10432/11/1449 cycles walk 1.58e+11 filter 4.05e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1218 of 1218, open x 24 (y 73), words 4592599, tries 7379219, tests 3.11e+10, 121s; level nodes/left/words 11:1218/0/3771 cycles walk 4.3e+10 filter 1.26e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 24 of 24, open x 0 (y 0), words 897689, tries 1444419, tests 1.27e+09, 10s; level nodes/left/words 11:24/0/37404 cycles walk 1.16e+10 filter 5.26e+10 pairs 8
+FIN T 21: x 0, open 0
+FINAL dist 11 part 43/60 FIN T 21: x 0, open 0
+== distance 11 part 44/60
+T 21 dx 11: classes 966108, here 15891, allowance 10 (share of y within it 0.262), nodes 6:461 7:1509 8:3982 9:7345 10:10119 11:15891, 6s
+T23 T 21 dx 11 K 6 part 44/60 complete: x done 15891 of 15891, open x 1143 (y 16206), words 20842605, tries 34758114, tests 1.93e+11, 451s; level nodes/left/words 6:461/699447/63 7:1509/513224/22 8:3982/382130/18 9:7345/271242/16 10:10119/149683/16 11:15891/1/1285 cycles walk 2.05e+11 filter 4.67e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1143 of 1143, open x 5 (y 8), words 2726543, tries 4484040, tests 2.86e+10, 110s; level nodes/left/words 11:1143/0/2385 cycles walk 2.6e+10 filter 1.15e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 5 of 5, open x 1 (y 1), words 205009, tries 378016, tests 1.67e+08, 5s; level nodes/left/words 11:5/0/41002 cycles walk 2.27e+09 filter 6.24e+09 pairs 2
+x 76589369 dist 11 words 31999 labelling 2033: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 44/60 FIN T 21: x 1, open 0
+== distance 11 part 45/60
+T 21 dx 11: classes 966108, here 19739, allowance 10 (share of y within it 0.262), nodes 6:451 7:1557 8:4277 9:8463 10:12181 11:19739, 8s
+T23 T 21 dx 11 K 6 part 45/60 complete: x done 19739 of 19739, open x 1608 (y 50185), words 25928530, tries 43078785, tests 2.15e+11, 526s; level nodes/left/words 6:451/713200/66 7:1557/505653/26 8:4277/374636/18 9:8463/263240/17 10:12181/144825/16 11:19739/3/1289 cycles walk 2.72e+11 filter 5.41e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1608 of 1608, open x 32 (y 144), words 5959839, tries 9645363, tests 4.38e+10, 174s; level nodes/left/words 11:1608/0/3706 cycles walk 5.84e+10 filter 1.83e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 32 of 32, open x 2 (y 18), words 1674261, tries 3343943, tests 1.47e+09, 12s; level nodes/left/words 11:32/1/52321 cycles walk 2.47e+10 filter 6.55e+10 pairs 135
+x 165449089 dist 11 words 17829 labelling 371: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165500587 dist 11 words 18898 labelling 1474: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 2, open 0
+FINAL dist 11 part 45/60 FIN T 21: x 2, open 0
+== distance 11 part 46/60
+T 21 dx 11: classes 966108, here 19072, allowance 10 (share of y within it 0.262), nodes 6:455 7:1609 8:4359 9:8398 10:12001 11:19072, 6s
+T23 T 21 dx 11 K 6 part 46/60 complete: x done 19072 of 19072, open x 1551 (y 23213), words 26176893, tries 43449768, tests 2.3e+11, 530s; level nodes/left/words 6:455/732568/61 7:1609/551820/24 8:4359/411732/18 9:8398/296021/17 10:12001/165223/16 11:19072/1/1347 cycles walk 2.59e+11 filter 5.48e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1551 of 1551, open x 18 (y 211), words 5015075, tries 8089468, tests 4.02e+10, 169s; level nodes/left/words 11:1551/0/3233 cycles walk 5.55e+10 filter 1.76e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 18 of 18, open x 2 (y 2), words 1340146, tries 2211870, tests 9.97e+08, 11s; level nodes/left/words 11:18/1/74453 cycles walk 1.73e+10 filter 4.74e+10 pairs 47
+x 165486519 dist 11 words 33551 labelling 2042: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165488449 dist 11 words 26193 labelling 493: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 2, open 0
+FINAL dist 11 part 46/60 FIN T 21: x 2, open 0
+== distance 11 part 47/60
+T 21 dx 11: classes 966108, here 19697, allowance 10 (share of y within it 0.262), nodes 6:486 7:1762 8:4775 9:8858 10:12485 11:19697, 6s
+T23 T 21 dx 11 K 6 part 47/60 complete: x done 19697 of 19697, open x 2074 (y 82559), words 28405609, tries 47149393, tests 2.41e+11, 572s; level nodes/left/words 6:486/730095/63 7:1762/529014/24 8:4775/395899/18 9:8858/283666/17 10:12485/157001/16 11:19697/4/1416 cycles walk 2.71e+11 filter 5.91e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 2074 of 2074, open x 34 (y 247), words 7520714, tries 12354967, tests 5.62e+10, 214s; level nodes/left/words 11:2074/0/3626 cycles walk 6.9e+10 filter 2.26e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 34 of 34, open x 1 (y 6), words 2268134, tries 3838897, tests 1.83e+09, 14s; level nodes/left/words 11:34/1/66710 cycles walk 2.8e+10 filter 7.8e+10 pairs 72
+x 165443759 dist 11 words 14127 labelling 1201: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 47/60 FIN T 21: x 1, open 0
+== distance 11 part 48/60
+T 21 dx 11: classes 966108, here 21315, allowance 10 (share of y within it 0.262), nodes 6:458 7:1600 8:4714 9:9386 10:13398 11:21315, 6s
+T23 T 21 dx 11 K 6 part 48/60 complete: x done 21315 of 21315, open x 1704 (y 51728), words 27507448, tries 45807589, tests 2.16e+11, 525s; level nodes/left/words 6:458/679545/69 7:1600/486783/25 8:4714/348686/18 9:9386/245533/16 10:13398/136893/16 11:21315/2/1266 cycles walk 2.64e+11 filter 5.36e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1704 of 1704, open x 23 (y 111), words 5253034, tries 8578265, tests 4.27e+10, 170s; level nodes/left/words 11:1704/0/3083 cycles walk 4.88e+10 filter 1.78e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 23 of 23, open x 0 (y 0), words 949169, tries 1473906, tests 1.12e+09, 8s; level nodes/left/words 11:23/0/41268 cycles walk 7.45e+09 filter 4.03e+10 pairs 8
+FIN T 21: x 0, open 0
+FINAL dist 11 part 48/60 FIN T 21: x 0, open 0
+== distance 11 part 49/60
+T 21 dx 11: classes 966108, here 14825, allowance 10 (share of y within it 0.262), nodes 6:482 7:1548 8:4015 9:7248 10:9603 11:14825, 6s
+T23 T 21 dx 11 K 6 part 49/60 complete: x done 14825 of 14825, open x 1109 (y 16842), words 18836312, tries 31401275, tests 1.82e+11, 443s; level nodes/left/words 6:482/708054/63 7:1548/502664/23 8:4015/360217/18 9:7248/252948/16 10:9603/137673/16 11:14825/1/1243 cycles walk 1.78e+11 filter 4.57e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1109 of 1109, open x 12 (y 21), words 3150749, tries 5136171, tests 2.78e+10, 107s; level nodes/left/words 11:1109/0/2841 cycles walk 2.97e+10 filter 1.12e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 12 of 12, open x 0 (y 0), words 445815, tries 751977, tests 5.3e+08, 6s; level nodes/left/words 11:12/0/37151 cycles walk 6.35e+09 filter 2.32e+10 pairs 4
+FIN T 21: x 0, open 0
+FINAL dist 11 part 49/60 FIN T 21: x 0, open 0
+== distance 11 part 50/60
+T 21 dx 11: classes 966108, here 17568, allowance 10 (share of y within it 0.262), nodes 6:483 7:1630 8:4431 9:8232 10:11272 11:17568, 7s
+T23 T 21 dx 11 K 6 part 50/60 complete: x done 17568 of 17568, open x 1313 (y 20765), words 22483951, tries 37539241, tests 2.09e+11, 522s; level nodes/left/words 6:483/699696/64 7:1630/503743/25 8:4431/372466/18 9:8232/265760/16 10:11272/147526/16 11:17568/1/1253 cycles walk 2.37e+11 filter 5.36e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1313 of 1313, open x 16 (y 42), words 4114039, tries 6687382, tests 3.32e+10, 132s; level nodes/left/words 11:1313/0/3133 cycles walk 3.77e+10 filter 1.39e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 16 of 16, open x 0 (y 0), words 642143, tries 1000012, tests 6.91e+08, 7s; level nodes/left/words 11:16/0/40134 cycles walk 6.11e+09 filter 2.73e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 50/60 FIN T 21: x 0, open 0
+== distance 11 part 51/60
+T 21 dx 11: classes 966108, here 15033, allowance 10 (share of y within it 0.262), nodes 6:433 7:1414 8:3857 9:7162 10:9720 11:15033, 6s
+T23 T 21 dx 11 K 6 part 51/60 complete: x done 15033 of 15033, open x 1336 (y 26880), words 19773821, tries 32845482, tests 1.89e+11, 457s; level nodes/left/words 6:433/713763/59 7:1414/512032/24 8:3857/387408/18 9:7162/280847/16 10:9720/153478/16 11:15033/2/1288 cycles walk 1.88e+11 filter 4.71e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1336 of 1336, open x 19 (y 55), words 4428276, tries 7217085, tests 3.56e+10, 141s; level nodes/left/words 11:1336/0/3315 cycles walk 4.15e+10 filter 1.47e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 19 of 19, open x 0 (y 0), words 1235947, tries 1998941, tests 1.01e+09, 9s; level nodes/left/words 11:19/0/65050 cycles walk 1.52e+10 filter 4.35e+10 pairs 24
+FIN T 21: x 0, open 0
+FINAL dist 11 part 51/60 FIN T 21: x 0, open 0
+== distance 11 part 52/60
+T 21 dx 11: classes 966108, here 14387, allowance 10 (share of y within it 0.262), nodes 6:445 7:1561 8:3822 9:6780 10:9212 11:14387, 5s
+T23 T 21 dx 11 K 6 part 52/60 complete: x done 14387 of 14387, open x 1082 (y 16004), words 18496562, tries 30878385, tests 1.76e+11, 417s; level nodes/left/words 6:445/694891/63 7:1561/497636/23 8:3822/363364/18 9:6780/258316/16 10:9212/143407/16 11:14387/1/1258 cycles walk 1.66e+11 filter 4.22e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1082 of 1082, open x 14 (y 34), words 3516269, tries 5755728, tests 2.86e+10, 110s; level nodes/left/words 11:1082/0/3250 cycles walk 3.05e+10 filter 1.15e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 14 of 14, open x 1 (y 1), words 545221, tries 862447, tests 6.27e+08, 6s; level nodes/left/words 11:14/0/38944 cycles walk 4.68e+09 filter 2.34e+10 pairs 10
+x 165467997 dist 11 words 29947 labelling 495: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 52/60 FIN T 21: x 1, open 0
+== distance 11 part 53/60
+T 21 dx 11: classes 966108, here 16969, allowance 10 (share of y within it 0.262), nodes 6:421 7:1478 8:4069 9:7736 10:10809 11:16969, 6s
+T23 T 21 dx 11 K 6 part 53/60 complete: x done 16969 of 16969, open x 1512 (y 30221), words 23884304, tries 39594767, tests 1.97e+11, 481s; level nodes/left/words 6:421/689663/64 7:1478/499899/24 8:4069/369725/18 9:7736/268147/16 10:10809/152944/16 11:16969/2/1382 cycles walk 2.19e+11 filter 4.83e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1512 of 1512, open x 16 (y 47), words 4367789, tries 7149301, tests 3.88e+10, 147s; level nodes/left/words 11:1512/0/2889 cycles walk 3.82e+10 filter 1.55e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 16 of 16, open x 1 (y 1), words 625631, tries 988381, tests 7.2e+08, 6s; level nodes/left/words 11:16/0/39102 cycles walk 4.82e+09 filter 2.57e+10 pairs 11
+x 331249403 dist 11 words 26860 labelling 1504: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 53/60 FIN T 21: x 1, open 0
+== distance 11 part 54/60
+T 21 dx 11: classes 966108, here 16490, allowance 10 (share of y within it 0.262), nodes 6:396 7:1412 8:3795 9:7262 10:10306 11:16490, 6s
+T23 T 21 dx 11 K 6 part 54/60 complete: x done 16490 of 16490, open x 1232 (y 16255), words 21694846, tries 36073133, tests 1.82e+11, 458s; level nodes/left/words 6:396/719500/64 7:1412/522266/25 8:3795/376003/18 9:7262/261061/17 10:10306/143064/16 11:16490/1/1290 cycles walk 2.04e+11 filter 4.47e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1232 of 1232, open x 7 (y 31), words 3039213, tries 4981896, tests 3.01e+10, 112s; level nodes/left/words 11:1232/0/2467 cycles walk 2.64e+10 filter 1.18e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 7 of 7, open x 1 (y 1), words 313098, tries 528386, tests 2.18e+08, 4s; level nodes/left/words 11:7/0/44728 cycles walk 2.96e+09 filter 8.77e+09 pairs 6
+x 165494649 dist 11 words 32954 labelling 1612: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 54/60 FIN T 21: x 1, open 0
+== distance 11 part 55/60
+T 21 dx 11: classes 966108, here 12406, allowance 10 (share of y within it 0.262), nodes 6:414 7:1344 8:3453 9:6039 10:8034 11:12406, 6s
+T23 T 21 dx 11 K 6 part 55/60 complete: x done 12406 of 12406, open x 1225 (y 23564), words 17173682, tries 28542393, tests 1.67e+11, 347s; level nodes/left/words 6:414/690354/66 7:1344/512176/23 8:3453/396113/18 9:6039/283914/16 10:8034/153173/16 11:12406/2/1356 cycles walk 1.45e+11 filter 3.63e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1225 of 1225, open x 17 (y 78), words 3857515, tries 6255551, tests 3.19e+10, 111s; level nodes/left/words 11:1225/0/3149 cycles walk 3.23e+10 filter 1.16e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 17 of 17, open x 0 (y 0), words 844144, tries 1346138, tests 7.16e+08, 6s; level nodes/left/words 11:17/0/49656 cycles walk 7.14e+09 filter 2.71e+10 pairs 12
+FIN T 21: x 0, open 0
+FINAL dist 11 part 55/60 FIN T 21: x 0, open 0
+== distance 11 part 56/60
+T 21 dx 11: classes 966108, here 14538, allowance 10 (share of y within it 0.262), nodes 6:432 7:1412 8:3701 9:6809 10:9335 11:14538, 6s
+T23 T 21 dx 11 K 6 part 56/60 complete: x done 14538 of 14538, open x 1226 (y 22479), words 19870546, tries 32956674, tests 1.73e+11, 493s; level nodes/left/words 6:432/688736/62 7:1412/486613/24 8:3701/359849/18 9:6809/261378/16 10:9335/143076/16 11:14538/2/1340 cycles walk 2.75e+11 filter 5.02e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1226 of 1226, open x 12 (y 27), words 3834323, tries 6264778, tests 3.12e+10, 113s; level nodes/left/words 11:1226/0/3128 cycles walk 3.36e+10 filter 1.18e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 12 of 12, open x 0 (y 0), words 471320, tries 758738, tests 5.73e+08, 5s; level nodes/left/words 11:12/0/39277 cycles walk 4.03e+09 filter 2.11e+10 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 56/60 FIN T 21: x 0, open 0
+== distance 11 part 57/60
+T 21 dx 11: classes 966108, here 15016, allowance 10 (share of y within it 0.262), nodes 6:438 7:1524 8:3964 9:7150 10:9649 11:15016, 6s
+T23 T 21 dx 11 K 6 part 57/60 complete: x done 15016 of 15016, open x 1134 (y 26477), words 19432808, tries 32439062, tests 1.9e+11, 440s; level nodes/left/words 6:438/727834/63 7:1524/532543/24 8:3964/394768/18 9:7150/275527/16 10:9649/150916/16 11:15016/2/1267 cycles walk 1.79e+11 filter 4.54e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1134 of 1134, open x 14 (y 232), words 3174056, tries 5171915, tests 2.87e+10, 107s; level nodes/left/words 11:1134/0/2799 cycles walk 2.84e+10 filter 1.12e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 14 of 14, open x 1 (y 1), words 1546143, tries 2394728, tests 8.4e+08, 8s; level nodes/left/words 11:14/1/110439 cycles walk 1.49e+10 filter 3.38e+10 pairs 45
+x 165495081 dist 11 words 19769 labelling 454: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 11 part 57/60 FIN T 21: x 1, open 0
+== distance 11 part 58/60
+T 21 dx 11: classes 966108, here 17272, allowance 10 (share of y within it 0.262), nodes 6:420 7:1457 8:3992 9:7737 10:10794 11:17272, 6s
+T23 T 21 dx 11 K 6 part 58/60 complete: x done 17272 of 17272, open x 1222 (y 15709), words 21887970, tries 36457011, tests 1.93e+11, 457s; level nodes/left/words 6:420/727494/66 7:1457/524876/25 8:3992/381160/18 9:7737/259600/17 10:10794/140811/17 11:17272/1/1242 cycles walk 2.09e+11 filter 4.74e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 1222 of 1222, open x 12 (y 55), words 3887445, tries 6358374, tests 3.28e+10, 127s; level nodes/left/words 11:1222/0/3181 cycles walk 3.55e+10 filter 1.33e+12 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 12 of 12, open x 0 (y 0), words 806401, tries 1299068, tests 5.6e+08, 7s; level nodes/left/words 11:12/0/67200 cycles walk 7.85e+09 filter 2.26e+10 pairs 16
+FIN T 21: x 0, open 0
+FINAL dist 11 part 58/60 FIN T 21: x 0, open 0
+== distance 11 part 59/60
+T 21 dx 11: classes 966108, here 12159, allowance 10 (share of y within it 0.262), nodes 6:414 7:1396 8:3446 9:5996 10:7960 11:12159, 7s
+T23 T 21 dx 11 K 6 part 59/60 complete: x done 12159 of 12159, open x 889 (y 26374), words 15103117, tries 25327223, tests 1.52e+11, 384s; level nodes/left/words 6:414/677049/66 7:1396/492921/23 8:3446/358084/17 9:5996/250871/16 10:7960/134867/16 11:12159/2/1213 cycles walk 1.59e+11 filter 4.01e+12 pairs 0
+retry 0: T23 T 21 dx 11 K 11 part 0/1 complete: x done 889 of 889, open x 4 (y 4), words 2273435, tries 3714532, tests 2.18e+10, 87s; level nodes/left/words 11:889/0/2557 cycles walk 2.43e+10 filter 8.92e+11 pairs 0
+retry 1: T23 T 21 dx 11 K 11 part 0/1 complete: x done 4 of 4, open x 0 (y 0), words 43866, tries 76595, tests 1.75e+08, 5s; level nodes/left/words 11:4/0/10966 cycles walk 4.53e+08 filter 6.72e+09 pairs 0
+FIN T 21: x 0, open 0
+FINAL dist 11 part 59/60 FIN T 21: x 0, open 0
+== distance 12 part 0/6
+T 21 dx 12: classes 5354, here 991, allowance 9 (share of y within it 0.0586), nodes 6:383 7:609 8:762 9:812 10:841 11:860 12:991, 5s
+T23 T 21 dx 12 K 6 part 0/6 complete: x done 991 of 991, open x 488 (y 137560), words 8954584, tries 15052504, tests 1.6e+11, 541s; level nodes/left/words 6:383/1890105/27 7:609/1725841/17 8:762/1600137/16 9:812/1487682/16 10:841/1323448/17 11:860/961426/19 12:991/139/8959
+retry 0: T23 T 21 dx 12 K 12 part 0/1 complete: x done 488 of 488, open x 91 (y 7673), words 32295065, tries 50114515, tests 4.14e+10, 449s; level nodes/left/words 12:488/16/66178
+retry 1: T23 T 21 dx 12 K 12 part 0/1 complete: x done 91 of 91, open x 54 (y 14786), words 13621970, tries 20697221, tests 1.75e+10, 243s; level nodes/left/words 12:91/162/149692
+retry 2: T23 T 21 dx 12 K 12 part 0/1 complete: x done 54 of 54, open x 34 (y 3454), words 39687405, tries 61194581, tests 1.78e+10, 485s; level nodes/left/words 12:54/64/734952
+retry 3: T23 T 21 dx 12 K 12 part 0/1 complete: x done 34 of 34, open x 25 (y 2468), words 25104467, tries 39348742, tests 1.37e+10, 418s; level nodes/left/words 12:34/73/738367
+FINAL dist 12 part 0/6 left 25: 165443849 165521059 165488421 331253110 331257463 331260917 77245739 165436979 165488427 165527881 165495329 165476445 165495325 331260919 165498761 165436943 165447257 165443841 165527925 331254034 165498735 120971983 165488443 165435714 165495317 
+x 165443849 dist 12 words 205439 labelling 1791: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165521059 dist 12 words 241672 labelling 1770: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165488421 dist 12 words 217758 labelling 479: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331253110 dist 12 words 217871 labelling 2028: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331257463 dist 12 words 156093 labelling 1407: open after 20000 words 6, all words 0, reversed last turn 0, relabelling 0
+x 331260917 dist 12 words 99698 labelling 2041: open after 20000 words 3, all words 0, reversed last turn 0, relabelling 0
+x 77245739 dist 12 words 291517 labelling 845: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165436979 dist 12 words 215844 labelling 2047: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165488427 dist 12 words 219373 labelling 939: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165527881 dist 12 words 239067 labelling 2011: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165495329 dist 12 words 191929 labelling 479: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165476445 dist 12 words 231886 labelling 2029: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165495325 dist 12 words 189607 labelling 411: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331260919 dist 12 words 101213 labelling 1913: open after 20000 words 14, all words 0, reversed last turn 0, relabelling 0
+x 165498761 dist 12 words 334059 labelling 431: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165436943 dist 12 words 211691 labelling 1531: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165447257 dist 12 words 210872 labelling 2017: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165443841 dist 12 words 166460 labelling 1012: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165527925 dist 12 words 225894 labelling 2013: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331254034 dist 12 words 295945 labelling 991: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165498735 dist 12 words 283117 labelling 1515: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 120971983 dist 12 words 316466 labelling 998: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165488443 dist 12 words 223742 labelling 1467: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165435714 dist 12 words 250172 labelling 1535: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165495317 dist 12 words 152283 labelling 1937: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 25, open 0
+FINAL dist 12 part 0/6 FIN T 21: x 25, open 0
+== distance 12 part 1/6
+T 21 dx 12: classes 5354, here 834, allowance 9 (share of y within it 0.0586), nodes 6:340 7:504 8:623 9:683 10:710 11:732 12:834, 4s
+T23 T 21 dx 12 K 6 part 1/6 complete: x done 834 of 834, open x 428 (y 90276), words 7709882, tries 13094125, tests 1.8e+11, 465s; level nodes/left/words 6:340/1862931/27 7:504/1714717/17 8:623/1578782/16 9:683/1455843/16 10:710/1290069/17 11:732/936863/19 12:834/108/9167 cycles walk 9.7e+10 filter 4.98e+12 pairs 0
+retry 0: T23 T 21 dx 12 K 12 part 0/1 complete: x done 428 of 428, open x 86 (y 1978), words 6724696, tries 10273287, tests 4.79e+10, 175s; level nodes/left/words 12:428/5/15712 cycles walk 6.81e+10 filter 1.83e+12 pairs 0
+retry 1: T23 T 21 dx 12 K 12 part 0/1 complete: x done 86 of 86, open x 13 (y 192), words 6733351, tries 18246314, tests 1.19e+10, 57s; level nodes/left/words 12:86/6/78295 cycles walk 1.18e+11 filter 4.59e+11 pairs 1776
+x 165473893 dist 12 words 325873 labelling 981: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165447269 dist 12 words 227352 labelling 1259: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331260921 dist 12 words 105095 labelling 501: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331256534 dist 12 words 166495 labelling 268: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165493713 dist 12 words 181035 labelling 1275: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165505623 dist 12 words 238508 labelling 479: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165469579 dist 12 words 229877 labelling 998: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331256998 dist 12 words 168386 labelling 511: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165495315 dist 12 words 168925 labelling 2027: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165456715 dist 12 words 233242 labelling 1243: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331257014 dist 12 words 114808 labelling 2041: open after 20000 words 10, all words 0, reversed last turn 0, relabelling 0
+x 165443839 dist 12 words 195516 labelling 1917: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165443847 dist 12 words 201462 labelling 477: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 13, open 0
+FINAL dist 12 part 1/6 FIN T 21: x 13, open 0
+== distance 12 part 2/6
+T 21 dx 12: classes 5354, here 802, allowance 9 (share of y within it 0.0586), nodes 6:349 7:534 8:637 9:671 10:689 11:709 12:802, 4s
+T23 T 21 dx 12 K 6 part 2/6 complete: x done 802 of 802, open x 413 (y 60882), words 7380206, tries 12590296, tests 1.77e+11, 877s; level nodes/left/words 6:349/1853364/27 7:534/1699410/16 8:637/1576213/16 9:671/1472746/16 10:689/1301287/16 11:709/922339/20 12:802/76/9122 cycles walk 1.87e+11 filter 7.75e+12 pairs 0
+retry 0: T23 T 21 dx 12 K 12 part 0/1 complete: x done 413 of 413, open x 67 (y 5119), words 6077011, tries 9358558, tests 4.63e+10, 447s; level nodes/left/words 12:413/12/14714 cycles walk 1.64e+11 filter 3.83e+12 pairs 0
+retry 1: T23 T 21 dx 12 K 12 part 0/1 complete: x done 67 of 67, open x 12 (y 444), words 5968232, tries 26224376, tests 9.85e+09, 165s; level nodes/left/words 12:67/14/89078 cycles walk 2.75e+11 filter 8.46e+11 pairs 3143
+x 165450657 dist 12 words 227451 labelling 1133: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331253844 dist 12 words 171015 labelling 2047: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165454143 dist 12 words 236313 labelling 379: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331256514 dist 12 words 169331 labelling 2015: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331256496 dist 12 words 163344 labelling 1993: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165442211 dist 12 words 221480 labelling 2002: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331253828 dist 12 words 195082 labelling 1709: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165493699 dist 12 words 216549 labelling 981: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331260915 dist 12 words 97238 labelling 1657: open after 20000 words 6, all words 0, reversed last turn 0, relabelling 0
+x 165432949 dist 12 words 233166 labelling 1468: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331257060 dist 12 words 156190 labelling 990: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165443585 dist 12 words 226513 labelling 1015: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 12, open 0
+FINAL dist 12 part 2/6 FIN T 21: x 12, open 0
+== distance 12 part 3/6
+T 21 dx 12: classes 5354, here 870, allowance 9 (share of y within it 0.0586), nodes 6:390 7:571 8:675 9:729 10:753 11:777 12:870, 5s
+T23 T 21 dx 12 K 6 part 3/6 complete: x done 870 of 870, open x 453 (y 85124), words 7943700, tries 13533445, tests 1.97e+11, 955s; level nodes/left/words 6:390/1845448/27 7:571/1690784/16 8:675/1557863/16 9:729/1446208/16 10:753/1286437/16 11:777/935318/19 12:870/98/9051 cycles walk 1.95e+11 filter 8.43e+12 pairs 0
+retry 0: T23 T 21 dx 12 K 12 part 0/1 complete: x done 453 of 453, open x 101 (y 1864), words 7364313, tries 11268672, tests 5.12e+10, 315s; level nodes/left/words 12:453/4/16257 cycles walk 1.24e+11 filter 2.67e+12 pairs 0
+retry 1: T23 T 21 dx 12 K 12 part 0/1 complete: x done 101 of 101, open x 15 (y 128), words 9819251, tries 20069875, tests 1.4e+10, 117s; level nodes/left/words 12:101/3/97220 cycles walk 1.93e+11 filter 7.63e+11 pairs 1199
+x 165436957 dist 12 words 213663 labelling 1939: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165486518 dist 12 words 280537 labelling 2047: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165495323 dist 12 words 226262 labelling 2011: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331257000 dist 12 words 159632 labelling 1215: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165455727 dist 12 words 208944 labelling 511: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165442221 dist 12 words 228829 labelling 467: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331257460 dist 12 words 166223 labelling 895: open after 20000 words 3, all words 0, reversed last turn 0, relabelling 0
+x 165436937 dist 12 words 230660 labelling 1759: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165507207 dist 12 words 235695 labelling 711: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331257478 dist 12 words 193288 labelling 1973: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165495223 dist 12 words 219273 labelling 895: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165493722 dist 12 words 281818 labelling 483: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165502191 dist 12 words 206395 labelling 1533: open after 20000 words 1, all words 0, reversed last turn 0, relabelling 0
+x 331253840 dist 12 words 186093 labelling 895: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331257466 dist 12 words 187069 labelling 375: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 15, open 0
+FINAL dist 12 part 3/6 FIN T 21: x 15, open 0
+== distance 12 part 4/6
+T 21 dx 12: classes 5354, here 962, allowance 9 (share of y within it 0.0586), nodes 6:416 7:597 8:735 9:799 10:821 11:843 12:962, 4s
+T23 T 21 dx 12 K 6 part 4/6 complete: x done 962 of 962, open x 498 (y 64854), words 8847349, tries 15009040, tests 2.05e+11, 810s; level nodes/left/words 6:416/1853810/28 7:597/1687394/17 8:735/1539947/16 9:799/1425082/16 10:821/1263101/16 11:843/899330/19 12:962/67/9118 cycles walk 1.73e+11 filter 7.16e+12 pairs 0
+retry 0: T23 T 21 dx 12 K 12 part 0/1 complete: x done 498 of 498, open x 81 (y 869), words 7531262, tries 11500598, tests 5.49e+10, 333s; level nodes/left/words 12:498/2/15123 cycles walk 1.3e+11 filter 2.86e+12 pairs 0
+retry 1: T23 T 21 dx 12 K 12 part 0/1 complete: x done 81 of 81, open x 6 (y 26), words 6595484, tries 11171215, tests 1.05e+10, 97s; level nodes/left/words 12:81/1/81426 cycles walk 1.48e+11 filter 6.57e+11 pairs 286
+x 165501934 dist 12 words 278416 labelling 2022: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165501917 dist 12 words 215336 labelling 985: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165502187 dist 12 words 202854 labelling 479: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165502185 dist 12 words 197083 labelling 887: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165495327 dist 12 words 205257 labelling 319: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165443835 dist 12 words 228747 labelling 1770: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 6, open 0
+FINAL dist 12 part 4/6 FIN T 21: x 6, open 0
+== distance 12 part 5/6
+T 21 dx 12: classes 5354, here 895, allowance 9 (share of y within it 0.0586), nodes 6:379 7:570 8:683 9:734 10:763 11:780 12:895, 5s
+T23 T 21 dx 12 K 6 part 5/6 complete: x done 895 of 895, open x 498 (y 67926), words 8485106, tries 14416123, tests 1.97e+11, 715s; level nodes/left/words 6:379/1859380/27 7:570/1713421/16 8:683/1590838/16 9:734/1461686/16 10:763/1289411/16 11:780/917020/19 12:895/76/9402 cycles walk 1.44e+11 filter 6.31e+12 pairs 0
+retry 0: T23 T 21 dx 12 K 12 part 0/1 complete: x done 498 of 498, open x 94 (y 1987), words 7760324, tries 11907989, tests 5.62e+10, 329s; level nodes/left/words 12:498/4/15583 cycles walk 1.14e+11 filter 2.82e+12 pairs 0
+retry 1: T23 T 21 dx 12 K 12 part 0/1 complete: x done 94 of 94, open x 12 (y 20), words 8323094, tries 13553843, tests 1.27e+10, 89s; level nodes/left/words 12:94/1/88544 cycles walk 1.11e+11 filter 6.33e+11 pairs 313
+x 331257015 dist 12 words 164527 labelling 1471: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165450703 dist 12 words 182543 labelling 1021: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165488423 dist 12 words 275595 labelling 1982: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165495321 dist 12 words 225981 labelling 767: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 331257061 dist 12 words 210981 labelling 1757: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165491439 dist 12 words 245808 labelling 621: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 253867611 dist 12 words 309407 labelling 1783: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165502189 dist 12 words 225400 labelling 959: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165533597 dist 12 words 267010 labelling 877: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165500569 dist 12 words 195682 labelling 2041: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165507209 dist 12 words 244423 labelling 2043: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+x 165505617 dist 12 words 232736 labelling 1881: open after 20000 words 0, all words 0, reversed last turn 0, relabelling 0
+FIN T 21: x 12, open 0
+FINAL dist 12 part 5/6 FIN T 21: x 12, open 0
+== distance 13 part 0/1
+T 21 dx 13: classes 2, here 2, allowance 8 (share of y within it 0.00897), nodes 6:2 7:2 8:2 9:2 10:2 11:2 12:2 13:2, 4s
+T23 T 21 dx 13 K 6 part 0/1 complete: x done 2 of 2, open x 2 (y 43559), words 28314, tries 40919, tests 2.67e+09, 18s; level nodes/left/words 6:2/2569100/16 7:2/2513975/16 8:2/2458924/16 9:2/2424970/16 10:2/2371267/16 11:2/1944026/58 12:2/1355388/76 13:2/21780/13943
+retry 0: T23 T 21 dx 13 K 13 part 0/1 complete: x done 2 of 2, open x 1 (y 5946), words 280395, tries 416519, tests 5.04e+09, 49s; level nodes/left/words 13:2/2973/140198
+retry 1: T23 T 21 dx 13 K 13 part 0/1 complete: x done 1 of 1, open x 1 (y 8238), words 211760, tries 300051, tests 5.67e+09, 66s; level nodes/left/words 13:1/8238/211760
+retry 2: T23 T 21 dx 13 K 13 part 0/1 complete: x done 1 of 1, open x 1 (y 300), words 1102197, tries 1500051, tests 2.79e+09, 47s; level nodes/left/words 13:1/300/1102197
+retry 3: T23 T 21 dx 13 K 13 part 0/1 complete: x done 1 of 1, open x 1 (y 569), words 1160050, tries 1500049, tests 3.13e+09, 61s; level nodes/left/words 13:1/569/1160050
+FINAL dist 13 part 0/1 left 1: 331273799 
+x 331273799 dist 13 words 1398498 labelling 1595: open after 20000 words 6963, all words 5, reversed last turn 0, relabelling 0
+FIN T 21: x 1, open 0
+FINAL dist 13 part 0/1 FIN T 21: x 1, open 0

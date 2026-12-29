@@ -1,0 +1,120 @@
+== distance 12 part 0/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 27s
+T 27 distance 12 part 0/30: open 0, X done 0, words 1755759, 265s; per level nodes/left/lookups 21/41257455/4.89e+09 844/88073355/1.11e+10 13785/13212853/4.63e+09 58215/0/7.66e+07
+== distance 12 part 1/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 35s
+T 27 distance 12 part 1/30: open 0, X done 0, words 3493562, 628s; per level nodes/left/lookups 21/63877585/6.59e+09 899/196403943/2.01e+10 17756/42707700/1.45e+10 101812/0/3.08e+08
+== distance 12 part 2/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 27s
+T 27 distance 12 part 2/30: open 0, X done 0, words 2526226, 375s; per level nodes/left/lookups 21/77929018/6.62e+09 897/156401695/1.94e+10 14148/22932124/1.14e+10 74420/0/1.87e+08
+== distance 12 part 3/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 23s
+T 27 distance 12 part 3/30: open 0, X done 0, words 3268918, 484s; per level nodes/left/lookups 21/61260043/5.77e+09 757/228410176/1.99e+10 14652/50100076/2.07e+10 79383/0/3.36e+08
+== distance 12 part 4/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 23s
+T 27 distance 12 part 4/30: open 0, X done 0, words 2172752, 248s; per level nodes/left/lookups 21/43863953/5.85e+09 802/204244825/1.57e+10 14026/21087186/7.67e+09 71369/0/9.8e+07
+== distance 12 part 5/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 23s
+T 27 distance 12 part 5/30: open 0, X done 0, words 1728422, 256s; per level nodes/left/lookups 21/52484262/6.98e+09 601/102086710/1.28e+10 9415/16990060/6.68e+09 49172/0/9.37e+07
+== distance 12 part 6/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 22s
+T 27 distance 12 part 6/30: open 0, X done 0, words 2921238, 401s; per level nodes/left/lookups 21/80354702/6.28e+09 900/195178693/2.08e+10 15977/27693300/1.13e+10 84156/0/1.81e+08
+== distance 12 part 7/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 28s
+T 27 distance 12 part 7/30: open 0, X done 0, words 2887467, 353s; per level nodes/left/lookups 21/81945562/7.5e+09 936/158693542/2.06e+10 16812/28975091/1.2e+10 88774/0/1.64e+08
+== distance 12 part 8/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 22s
+T 27 distance 12 part 8/30: open 0, X done 0, words 1131819, 195s; per level nodes/left/lookups 21/48036905/5.82e+09 540/58007111/9.54e+09 8201/14419692/4.59e+09 31513/0/5.09e+07
+== distance 12 part 9/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 24s
+T 27 distance 12 part 9/30: open 0, X done 0, words 5086978, 825s; per level nodes/left/lookups 21/68027380/6.3e+09 1110/505314724/3.37e+10 21933/88508352/3.52e+10 115077/0/7.38e+08
+== distance 12 part 10/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 26s
+T 27 distance 12 part 10/30: open 0, X done 0, words 4377254, 689s; per level nodes/left/lookups 21/56931351/7.1e+09 934/292284701/2.05e+10 20179/70900555/3.05e+10 101493/0/5.06e+08
+== distance 12 part 11/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 21s
+T 27 distance 12 part 11/30: open 0, X done 0, words 2330690, 260s; per level nodes/left/lookups 21/40482225/6.86e+09 730/118638870/1.01e+10 14031/21594577/6.87e+09 77062/0/1.39e+08
+== distance 12 part 12/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 24s
+T 27 distance 12 part 12/30: open 0, X done 0, words 2220829, 486s; per level nodes/left/lookups 21/69297569/6.59e+09 666/219329665/1.98e+10 9667/33837687/1.38e+10 48466/0/2.82e+08
+== distance 12 part 13/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 23s
+T 27 distance 12 part 13/30: open 0, X done 0, words 2457199, 405s; per level nodes/left/lookups 21/95822127/6.66e+09 730/191104417/2.04e+10 11838/30335796/1.44e+10 57907/0/1.76e+08
+== distance 12 part 14/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 23s
+T 27 distance 12 part 14/30: open 0, X done 0, words 2300416, 347s; per level nodes/left/lookups 21/79407775/7.49e+09 750/145036045/1.71e+10 13203/18492122/9.43e+09 75011/0/1.06e+08
+== distance 12 part 15/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 23s
+T 27 distance 12 part 15/30: open 0, X done 0, words 2878677, 435s; per level nodes/left/lookups 21/83909126/5.97e+09 832/205297926/2.11e+10 16305/32770482/1.6e+10 77881/0/1.83e+08
+== distance 12 part 16/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 29s
+T 27 distance 12 part 16/30: open 0, X done 0, words 3528919, 482s; per level nodes/left/lookups 21/77616865/6.17e+09 711/226928743/1.65e+10 15279/41163597/1.72e+10 94249/0/3.17e+08
+== distance 12 part 17/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 32s
+T 27 distance 12 part 17/30: open 0, X done 0, words 3245992, 533s; per level nodes/left/lookups 21/68337298/7.63e+09 913/173470634/1.78e+10 17217/29273728/1.01e+10 105642/0/2.56e+08
+== distance 12 part 18/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 40s
+T 27 distance 12 part 18/30: open 0, X done 0, words 2622692, 622s; per level nodes/left/lookups 21/66652509/6.79e+09 942/230757343/2.01e+10 14826/39862936/1.25e+10 69864/0/3.31e+08
+== distance 12 part 19/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 34s
+T 27 distance 12 part 19/30: open 0, X done 0, words 2045850, 348s; per level nodes/left/lookups 21/38617798/7.59e+09 753/131188628/1.15e+10 12969/23343740/8.75e+09 64584/0/1.01e+08
+== distance 12 part 20/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 34s
+T 27 distance 12 part 20/30: open 0, X done 0, words 3910124, 815s; per level nodes/left/lookups 21/104111785/7.68e+09 948/298083142/2.37e+10 18283/56044596/2.66e+10 93133/0/3.73e+08
+== distance 12 part 21/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 39s
+T 27 distance 12 part 21/30: open 0, X done 0, words 3027172, 574s; per level nodes/left/lookups 21/68824601/6.6e+09 795/171326017/1.64e+10 15140/40779134/1.39e+10 81778/0/3.42e+08
+== distance 12 part 22/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 21; 31s
+T 27 distance 12 part 22/30: open 0, X done 0, words 3252648, 619s; per level nodes/left/lookups 21/38657032/6.87e+09 870/248496909/1.9e+10 15693/60290734/1.63e+10 84084/0/4.9e+08
+== distance 12 part 23/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 20; 32s
+T 27 distance 12 part 23/30: open 0, X done 0, words 1680991, 365s; per level nodes/left/lookups 20/50898034/6.36e+09 615/130984142/1.46e+10 9078/20039450/7.44e+09 47006/0/9.93e+07
+== distance 12 part 24/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 20; 24s
+T 27 distance 12 part 24/30: open 0, X done 0, words 2201326, 289s; per level nodes/left/lookups 20/67476206/6.51e+09 869/137876328/1.68e+10 12797/17387132/6.74e+09 66704/0/1.14e+08
+== distance 12 part 25/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 20; 23s
+T 27 distance 12 part 25/30: open 0, X done 0, words 2297846, 253s; per level nodes/left/lookups 20/34145380/5.34e+09 729/121398635/1.13e+10 13716/25567424/1.03e+10 72183/0/1.4e+08
+== distance 12 part 26/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 20; 23s
+T 27 distance 12 part 26/30: open 0, X done 0, words 2686092, 377s; per level nodes/left/lookups 20/42898426/6.27e+09 807/190566205/1.44e+10 14537/36572772/1.33e+10 72594/0/2.49e+08
+== distance 12 part 27/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 20; 20s
+T 27 distance 12 part 27/30: open 0, X done 0, words 3102821, 453s; per level nodes/left/lookups 20/63067200/6.17e+09 826/268309753/2.32e+10 13568/50654198/1.6e+10 73467/0/4.1e+08
+== distance 12 part 28/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 20; 23s
+T 27 distance 12 part 28/30: open 0, X done 0, words 2194836, 337s; per level nodes/left/lookups 20/45226644/4.71e+09 833/186254442/1.84e+10 12280/21779275/8.37e+09 59200/0/1.3e+08
+== distance 12 part 29/30
+target 27 distance 12; nodes at 12: 2460026 at 9: 444983 at 7: 24824 at 5: 623; tops here 20; 23s
+T 27 distance 12 part 29/30: open 0, X done 0, words 3481376, 392s; per level nodes/left/lookups 20/48956075/6.05e+09 976/254308520/2.21e+10 18605/39848550/1.49e+10 102444/0/2.67e+08
+== distance 13 part 0/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 39; 4s
+T 27 distance 13 part 0/10: open 0, X done 0, words 288450, 988s; per level nodes/left/lookups 39/1383488125/3.09e+10 266/2858899960/6.48e+10 364/627398421/2.98e+10 408/0/1.93e+09
+== distance 13 part 1/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 39; 4s
+T 27 distance 13 part 1/10: open 0, X done 0, words 318043, 774s; per level nodes/left/lookups 39/1300538881/3.21e+10 306/2952179893/6.73e+10 445/714375198/3.35e+10 495/0/2.1e+09
+== distance 13 part 2/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 39; 4s
+T 27 distance 13 part 2/10: open 0, X done 0, words 213327, 690s; per level nodes/left/lookups 39/1528684251/3.11e+10 204/2295809593/5.13e+10 289/616181213/2.57e+10 315/0/1.75e+09
+== distance 13 part 3/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 39; 5s
+T 27 distance 13 part 3/10: open 0, X done 0, words 254797, 798s; per level nodes/left/lookups 39/1709513788/3.03e+10 253/3170494034/6.53e+10 332/594269620/3.25e+10 359/0/1.73e+09
+== distance 13 part 4/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 39; 4s
+T 27 distance 13 part 4/10: open 0, X done 0, words 225915, 678s; per level nodes/left/lookups 39/1510334132/3.05e+10 216/2835889972/5.76e+10 290/694684881/2.97e+10 311/0/1.97e+09
+== distance 13 part 5/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 38; 4s
+T 27 distance 13 part 5/10: open 0, X done 0, words 225347, 604s; per level nodes/left/lookups 38/1490549825/3.16e+10 221/2325156647/5.8e+10 270/598799645/2.42e+10 286/0/1.79e+09
+== distance 13 part 6/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 38; 3s
+T 27 distance 13 part 6/10: open 0, X done 0, words 205253, 607s; per level nodes/left/lookups 38/1332346779/3.05e+10 184/2323802809/4.97e+10 233/430926295/2.38e+10 246/0/1.29e+09
+== distance 13 part 7/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 38; 4s
+T 27 distance 13 part 7/10: open 0, X done 0, words 253648, 600s; per level nodes/left/lookups 38/1225520413/3.08e+10 242/2339333305/5.14e+10 335/572857815/2.57e+10 360/0/1.62e+09
+== distance 13 part 8/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 38; 4s
+T 27 distance 13 part 8/10: open 0, X done 0, words 179819, 546s; per level nodes/left/lookups 38/1444570330/3.12e+10 164/1833235205/4.39e+10 222/299465120/1.88e+10 240/0/8.55e+08
+== distance 13 part 9/10
+target 27 distance 13; nodes at 13: 3561 at 9: 3297 at 7: 2429 at 5: 385; tops here 38; 3s
+T 27 distance 13 part 9/10: open 0, X done 0, words 388453, 1014s; per level nodes/left/lookups 38/1515799411/3.06e+10 373/3867180313/8.72e+10 517/856427702/4e+10 541/0/2.38e+09

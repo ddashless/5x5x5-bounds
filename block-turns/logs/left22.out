@@ -1,0 +1,4 @@
+stage maxima 13 and 15 (any orientation), target 22; best orientation, placements over limit: 8:2644453 9:2409480 10:1700026 11:484742 12:16021 13:0 14:0
+best single orientation has maximum 13; positions to do 207: 11:52 12:150 13:5
+T 22 part 0/1: open 1 in 207 positions, words 1130545, 55s
+positions still open 1: 331273799

@@ -1,0 +1,7 @@
+Rw2 Lw2 Fw2 Bw2 
+dist 13 classes 5 left out 3 to check 2 (own neighbour 2); neighbours at same distance 0..4: 3 0 0 0 2
+dist 12 classes 19041 left out 13687 to check 5354 (own neighbour 2260); neighbours at same distance 0..4: 9864 3813 3514 1011 839
+dist 11 classes 2401950 left out 1435842 to check 966108 (own neighbour 53056); neighbours at same distance 0..4: 443056 515177 633029 495528 315160
+dist 10 classes 9581959 left out 3909728 to check 5672231 (own neighbour 139565); neighbours at same distance 0..4: 580015 1403690 2706628 2876769 2014857
+dist 9 classes 6766171 left out 1891504 to check 4874667 (own neighbour 100924); neighbours at same distance 0..4: 1007400 1452925 1981390 1518302 806154
+both left out: 0

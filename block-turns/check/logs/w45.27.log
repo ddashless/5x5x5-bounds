@@ -1,0 +1,400 @@
+== distance 10 part 0/10
+turns 20
+T 27 distance 10: kept X 3883385, here 294489, tops 413, 33s
+ at 5: 413 at 6: 1818 at 7: 9100 at 8: 47524 at 9: 155266 at 10: 294489
+W45 T 27 distance 10 part 0/10: X 294489, open pairs 0, words 722652, rows 7.244e+06, 193s
+== distance 10 part 1/10
+turns 20
+T 27 distance 10: kept X 3883385, here 448287, tops 547, 43s
+ at 5: 547 at 6: 2741 at 7: 14577 at 8: 76422 at 9: 243121 at 10: 448287
+W45 T 27 distance 10 part 1/10: X 448287, open pairs 0, words 985668, rows 1.141e+07, 241s
+== distance 10 part 2/10
+turns 20
+T 27 distance 10: kept X 3883385, here 355149, tops 451, 36s
+ at 5: 451 at 6: 2225 at 7: 11569 at 8: 59514 at 9: 190819 at 10: 355149
+W45 T 27 distance 10 part 2/10: X 355149, open pairs 0, words 808454, rows 9.311e+06, 185s
+== distance 10 part 3/10
+turns 20
+T 27 distance 10: kept X 3883385, here 335322, tops 417, 35s
+ at 5: 417 at 6: 1986 at 7: 10022 at 8: 52776 at 9: 175173 at 10: 335322
+W45 T 27 distance 10 part 3/10: X 335322, open pairs 0, words 737806, rows 8.164e+06, 194s
+== distance 10 part 4/10
+turns 20
+T 27 distance 10: kept X 3883385, here 540485, tops 621, 37s
+ at 5: 621 at 6: 2881 at 7: 15480 at 8: 84123 at 9: 280520 at 10: 540485
+W45 T 27 distance 10 part 4/10: X 540485, open pairs 0, words 1099068, rows 1.202e+07, 262s
+== distance 10 part 5/10
+turns 20
+T 27 distance 10: kept X 3883385, here 422567, tops 460, 48s
+ at 5: 460 at 6: 2223 at 7: 11810 at 8: 65231 at 9: 219876 at 10: 422567
+W45 T 27 distance 10 part 5/10: X 422567, open pairs 0, words 818180, rows 9.279e+06, 222s
+== distance 10 part 6/10
+turns 20
+T 27 distance 10: kept X 3883385, here 440575, tops 591, 51s
+ at 5: 591 at 6: 2825 at 7: 14722 at 8: 74043 at 9: 236563 at 10: 440575
+W45 T 27 distance 10 part 6/10: X 440575, open pairs 0, words 1058184, rows 1.209e+07, 279s
+== distance 10 part 7/10
+turns 20
+T 27 distance 10: kept X 3883385, here 271010, tops 382, 38s
+ at 5: 382 at 6: 1784 at 7: 8973 at 8: 45768 at 9: 146444 at 10: 271010
+W45 T 27 distance 10 part 7/10: X 271010, open pairs 0, words 672772, rows 7.073e+06, 198s
+== distance 10 part 8/10
+turns 20
+T 27 distance 10: kept X 3883385, here 273964, tops 363, 38s
+ at 5: 363 at 6: 1707 at 7: 8504 at 8: 43602 at 9: 145520 at 10: 273964
+W45 T 27 distance 10 part 8/10: X 273964, open pairs 0, words 645252, rows 7.33e+06, 194s
+== distance 10 part 9/10
+turns 20
+T 27 distance 10: kept X 3883385, here 501537, tops 485, 53s
+ at 5: 485 at 6: 2536 at 7: 14510 at 8: 78009 at 9: 260459 at 10: 501537
+W45 T 27 distance 10 part 9/10: X 501537, open pairs 0, words 873948, rows 1.028e+07, 269s
+== distance 11 part 0/30
+turns 20
+T 27 distance 11: kept X 7691980, here 337317, tops 168, 26s
+ at 5: 168 at 6: 803 at 7: 3974 at 8: 23724 at 9: 94986 at 10: 221336 at 11: 337317
+W45 T 27 distance 11 part 0/30: X 337317, open pairs 0, words 953632, rows 2.253e+09, 107s
+== distance 11 part 1/30
+turns 20
+T 27 distance 11: kept X 7691980, here 282833, tops 207, 26s
+ at 5: 207 at 6: 1032 at 7: 5228 at 8: 27480 at 9: 94240 at 10: 193347 at 11: 282833
+W45 T 27 distance 11 part 1/30: X 282833, open pairs 0, words 1082468, rows 2.855e+09, 127s
+== distance 11 part 2/30
+turns 20
+T 27 distance 11: kept X 7691980, here 381027, tops 176, 26s
+ at 5: 176 at 6: 962 at 7: 5005 at 8: 27407 at 9: 107523 at 10: 248326 at 11: 381027
+W45 T 27 distance 11 part 2/30: X 381027, open pairs 0, words 1097730, rows 2.283e+09, 113s
+== distance 11 part 3/30
+turns 20
+T 27 distance 11: kept X 7691980, here 131151, tops 142, 26s
+ at 5: 142 at 6: 615 at 7: 2607 at 8: 12768 at 9: 42811 at 10: 88411 at 11: 131151
+W45 T 27 distance 11 part 3/30: X 131151, open pairs 0, words 649112, rows 1.97e+09, 97s
+== distance 11 part 4/30
+turns 20
+T 27 distance 11: kept X 7691980, here 398177, tops 231, 29s
+ at 5: 231 at 6: 1061 at 7: 5281 at 8: 29381 at 9: 114713 at 10: 262554 at 11: 398177
+W45 T 27 distance 11 part 4/30: X 398177, open pairs 0, words 1258932, rows 3.117e+09, 140s
+== distance 11 part 5/30
+turns 20
+T 27 distance 11: kept X 7691980, here 248030, tops 145, 27s
+ at 5: 145 at 6: 626 at 7: 3165 at 8: 18425 at 9: 71921 at 10: 163493 at 11: 248030
+W45 T 27 distance 11 part 5/30: X 248030, open pairs 0, words 760236, rows 1.993e+09, 102s
+== distance 11 part 6/30
+turns 20
+T 27 distance 11: kept X 7691980, here 272281, tops 185, 27s
+ at 5: 185 at 6: 918 at 7: 4428 at 8: 22073 at 9: 81603 at 10: 179759 at 11: 272281
+W45 T 27 distance 11 part 6/30: X 272281, open pairs 0, words 823292, rows 2.505e+09, 115s
+== distance 11 part 7/30
+turns 20
+T 27 distance 11: kept X 7691980, here 116855, tops 113, 26s
+ at 5: 113 at 6: 529 at 7: 2414 at 8: 11546 at 9: 38552 at 10: 79372 at 11: 116855
+W45 T 27 distance 11 part 7/30: X 116855, open pairs 0, words 496972, rows 1.507e+09, 85s
+== distance 11 part 8/30
+turns 20
+T 27 distance 11: kept X 7691980, here 205773, tops 133, 26s
+ at 5: 133 at 6: 566 at 7: 2736 at 8: 13449 at 9: 51808 at 10: 126928 at 11: 205773
+W45 T 27 distance 11 part 8/30: X 205773, open pairs 0, words 545500, rows 1.837e+09, 115s
+== distance 11 part 9/30
+turns 20
+T 27 distance 11: kept X 7691980, here 405067, tops 199, 58s
+ at 5: 199 at 6: 1072 at 7: 5793 at 8: 31620 at 9: 119783 at 10: 267175 at 11: 405067
+W45 T 27 distance 11 part 9/30: X 405067, open pairs 0, words 936724, rows 2.474e+09, 224s
+== distance 11 part 10/30
+turns 20
+T 27 distance 11: kept X 7691980, here 143479, tops 176, 48s
+ at 5: 176 at 6: 697 at 7: 3343 at 8: 15252 at 9: 49537 at 10: 98076 at 11: 143479
+W45 T 27 distance 11 part 10/30: X 143479, open pairs 0, words 515376, rows 2.12e+09, 181s
+== distance 11 part 11/30
+turns 20
+T 27 distance 11: kept X 7691980, here 253506, tops 196, 50s
+ at 5: 196 at 6: 933 at 7: 4923 at 8: 24749 at 9: 84556 at 10: 172940 at 11: 253506
+W45 T 27 distance 11 part 11/30: X 253506, open pairs 0, words 842816, rows 2.572e+09, 205s
+== distance 11 part 12/30
+turns 20
+T 27 distance 11: kept X 7691980, here 135530, tops 126, 51s
+ at 5: 126 at 6: 562 at 7: 2775 at 8: 13382 at 9: 44017 at 10: 91158 at 11: 135530
+W45 T 27 distance 11 part 12/30: X 135530, open pairs 0, words 631432, rows 1.645e+09, 155s
+== distance 11 part 13/30
+turns 20
+T 27 distance 11: kept X 7691980, here 339337, tops 130, 60s
+ at 5: 130 at 6: 648 at 7: 3622 at 8: 21056 at 9: 90301 at 10: 216414 at 11: 339337
+W45 T 27 distance 11 part 13/30: X 339337, open pairs 0, words 677322, rows 1.587e+09, 159s
+== distance 11 part 14/30
+turns 20
+T 27 distance 11: kept X 7691980, here 427625, tops 235, 36s
+ at 5: 235 at 6: 1063 at 7: 5369 at 8: 30458 at 9: 121574 at 10: 280066 at 11: 427625
+W45 T 27 distance 11 part 14/30: X 427625, open pairs 0, words 1172596, rows 3.182e+09, 217s
+== distance 11 part 15/30
+turns 20
+T 27 distance 11: kept X 7691980, here 255028, tops 162, 54s
+ at 5: 162 at 6: 714 at 7: 3352 at 8: 18862 at 9: 74157 at 10: 168167 at 11: 255028
+W45 T 27 distance 11 part 15/30: X 255028, open pairs 0, words 873692, rows 2.135e+09, 185s
+== distance 11 part 16/30
+turns 20
+T 27 distance 11: kept X 7691980, here 346362, tops 215, 50s
+ at 5: 215 at 6: 1016 at 7: 5273 at 8: 29110 at 9: 109162 at 10: 234946 at 11: 346362
+W45 T 27 distance 11 part 16/30: X 346362, open pairs 0, words 1630201, rows 2.985e+09, 241s
+== distance 11 part 17/30
+turns 20
+T 27 distance 11: kept X 7691980, here 224411, tops 152, 54s
+ at 5: 152 at 6: 731 at 7: 3484 at 8: 17655 at 9: 66469 at 10: 147543 at 11: 224411
+W45 T 27 distance 11 part 17/30: X 224411, open pairs 0, words 616015, rows 1.875e+09, 179s
+== distance 11 part 18/30
+turns 20
+T 27 distance 11: kept X 7691980, here 108049, tops 83, 43s
+ at 5: 83 at 6: 386 at 7: 1779 at 8: 8989 at 9: 32509 at 10: 72342 at 11: 108049
+W45 T 27 distance 11 part 18/30: X 108049, open pairs 0, words 449428, rows 1.131e+09, 125s
+== distance 11 part 19/30
+turns 20
+T 27 distance 11: kept X 7691980, here 255964, tops 151, 58s
+ at 5: 151 at 6: 744 at 7: 3968 at 8: 19741 at 9: 73167 at 10: 165720 at 11: 255964
+W45 T 27 distance 11 part 19/30: X 255964, open pairs 0, words 859460, rows 2.009e+09, 188s
+== distance 11 part 20/30
+turns 20
+T 27 distance 11: kept X 7691980, here 94818, tops 71, 51s
+ at 5: 71 at 6: 315 at 7: 1431 at 8: 7634 at 9: 28930 at 10: 63325 at 11: 94818
+W45 T 27 distance 11 part 20/30: X 94818, open pairs 0, words 254788, rows 9.558e+08, 115s
+== distance 11 part 21/30
+turns 20
+T 27 distance 11: kept X 7691980, here 277594, tops 163, 40s
+ at 5: 163 at 6: 820 at 7: 3948 at 8: 22519 at 9: 85404 at 10: 185781 at 11: 277594
+W45 T 27 distance 11 part 21/30: X 277594, open pairs 0, words 1040580, rows 2.228e+09, 173s
+== distance 11 part 22/30
+turns 20
+T 27 distance 11: kept X 7691980, here 181351, tops 153, 45s
+ at 5: 153 at 6: 722 at 7: 3566 at 8: 18091 at 9: 60841 at 10: 125643 at 11: 181351
+W45 T 27 distance 11 part 22/30: X 181351, open pairs 0, words 806876, rows 2.112e+09, 166s
+== distance 11 part 23/30
+turns 20
+T 27 distance 11: kept X 7691980, here 217666, tops 166, 48s
+ at 5: 166 at 6: 770 at 7: 3590 at 8: 18571 at 9: 67793 at 10: 146592 at 11: 217666
+W45 T 27 distance 11 part 23/30: X 217666, open pairs 0, words 846040, rows 2.327e+09, 170s
+== distance 11 part 24/30
+turns 20
+T 27 distance 11: kept X 7691980, here 249252, tops 169, 50s
+ at 5: 169 at 6: 796 at 7: 4422 at 8: 22895 at 9: 80083 at 10: 169104 at 11: 249252
+W45 T 27 distance 11 part 24/30: X 249252, open pairs 0, words 1036716, rows 2.271e+09, 194s
+== distance 11 part 25/30
+turns 20
+T 27 distance 11: kept X 7691980, here 324990, tops 177, 52s
+ at 5: 177 at 6: 981 at 7: 5019 at 8: 27273 at 9: 101107 at 10: 220431 at 11: 324990
+W45 T 27 distance 11 part 25/30: X 324990, open pairs 0, words 1265644, rows 2.356e+09, 196s
+== distance 11 part 26/30
+turns 20
+T 27 distance 11: kept X 7691980, here 208900, tops 193, 79s
+ at 5: 193 at 6: 909 at 7: 4401 at 8: 20630 at 9: 68354 at 10: 141972 at 11: 208900
+W45 T 27 distance 11 part 26/30: X 208900, open pairs 0, words 894140, rows 2.685e+09, 243s
+== distance 11 part 27/30
+turns 20
+T 27 distance 11: kept X 7691980, here 208328, tops 116, 54s
+ at 5: 116 at 6: 566 at 7: 2831 at 8: 15791 at 9: 59905 at 10: 135695 at 11: 208328
+W45 T 27 distance 11 part 27/30: X 208328, open pairs 0, words 775232, rows 1.597e+09, 157s
+== distance 11 part 28/30
+turns 20
+T 27 distance 11: kept X 7691980, here 285991, tops 156, 30s
+ at 5: 156 at 6: 775 at 7: 3828 at 8: 20986 at 9: 80805 at 10: 186577 at 11: 285991
+W45 T 27 distance 11 part 28/30: X 285991, open pairs 0, words 668048, rows 2.162e+09, 157s
+== distance 11 part 29/30
+turns 20
+T 27 distance 11: kept X 7691980, here 375288, tops 149, 58s
+ at 5: 149 at 6: 835 at 7: 4711 at 8: 25761 at 9: 102482 at 10: 243123 at 11: 375288
+W45 T 27 distance 11 part 29/30: X 375288, open pairs 0, words 838892, rows 2.053e+09, 195s
+== distance 12 part 0/30
+turns 20
+T 27 distance 12: kept X 2460026, here 110048, tops 142, 22s
+ at 5: 142 at 6: 669 at 7: 3255 at 8: 15833 at 9: 45759 at 10: 76435 at 11: 92258 at 12: 110048
+W45 T 27 distance 12 part 0/30: X 110048, open pairs 0, words 11812696, rows 7.865e+10, 979s
+== distance 12 part 1/30
+turns 20
+T 27 distance 12: kept X 2460026, here 84705, tops 156, 24s
+ at 5: 156 at 6: 836 at 7: 3854 at 8: 15901 at 9: 38700 at 10: 60291 at 11: 71691 at 12: 84705
+W45 T 27 distance 12 part 1/30: X 84705, open pairs 0, words 12746208, rows 9.516e+10, 1137s
+== distance 12 part 2/30
+turns 20
+T 27 distance 12: kept X 2460026, here 126684, tops 158, 25s
+ at 5: 158 at 6: 782 at 7: 3926 at 8: 18034 at 9: 51606 at 10: 87628 at 11: 106229 at 12: 126684
+W45 T 27 distance 12 part 2/30: X 126684, open pairs 0, words 12988202, rows 6.941e+10, 1031s
+== distance 12 part 3/30
+turns 20
+T 27 distance 12: kept X 2460026, here 40292, tops 108, 26s
+ at 5: 108 at 6: 464 at 7: 1908 at 8: 7486 at 9: 18362 at 10: 28744 at 11: 33993 at 12: 40292
+W45 T 27 distance 12 part 3/30: X 40292, open pairs 0, words 5816800, rows 5.99e+10, 863s
+== distance 12 part 4/30
+turns 20
+T 27 distance 12: kept X 2460026, here 129182, tops 185, 28s
+ at 5: 185 at 6: 858 at 7: 4156 at 8: 18751 at 9: 53686 at 10: 89745 at 11: 108306 at 12: 129182
+W45 T 27 distance 12 part 4/30: X 129182, open pairs 0, words 15949196, rows 1.032e+11, 1415s
+== distance 12 part 5/30
+turns 20
+T 27 distance 12: kept X 2460026, here 81144, tops 110, 26s
+ at 5: 110 at 6: 519 at 7: 2588 at 8: 11983 at 9: 33477 at 10: 55834 at 11: 67890 at 12: 81144
+W45 T 27 distance 12 part 5/30: X 81144, open pairs 0, words 9095416, rows 5.511e+10, 835s
+== distance 12 part 6/30
+turns 20
+T 27 distance 12: kept X 2460026, here 88805, tops 150, 25s
+ at 5: 150 at 6: 781 at 7: 3407 at 8: 14286 at 9: 38206 at 10: 62131 at 11: 74542 at 12: 88805
+W45 T 27 distance 12 part 6/30: X 88805, open pairs 0, words 9259256, rows 7.481e+10, 1005s
+== distance 12 part 7/30
+turns 20
+T 27 distance 12: kept X 2460026, here 33512, tops 87, 28s
+ at 5: 87 at 6: 419 at 7: 1692 at 8: 6543 at 9: 15642 at 10: 24079 at 11: 28422 at 12: 33512
+W45 T 27 distance 12 part 7/30: X 33512, open pairs 0, words 3974500, rows 4.438e+10, 595s
+== distance 12 part 8/30
+turns 20
+T 27 distance 12: kept X 2460026, here 82057, tops 107, 21s
+ at 5: 107 at 6: 471 at 7: 2065 at 8: 8795 at 9: 27502 at 10: 52911 at 11: 67298 at 12: 82057
+W45 T 27 distance 12 part 8/30: X 82057, open pairs 0, words 6198308, rows 4.807e+10, 677s
+== distance 12 part 9/30
+turns 20
+T 27 distance 12: kept X 2460026, here 129085, tops 156, 31s
+ at 5: 156 at 6: 883 at 7: 4574 at 8: 19543 at 9: 53052 at 10: 88378 at 11: 107516 at 12: 129085
+W45 T 27 distance 12 part 9/30: X 129085, open pairs 0, words 12953920, rows 6.685e+10, 1015s
+== distance 12 part 10/30
+turns 20
+T 27 distance 12: kept X 2460026, here 42005, tops 135, 24s
+ at 5: 135 at 6: 562 at 7: 2422 at 8: 8738 at 9: 19979 at 10: 30267 at 11: 35584 at 12: 42005
+W45 T 27 distance 12 part 10/30: X 42005, open pairs 0, words 3867732, rows 4.276e+10, 693s
+== distance 12 part 11/30
+turns 20
+T 27 distance 12: kept X 2460026, here 71208, tops 162, 27s
+ at 5: 162 at 6: 779 at 7: 3634 at 8: 14337 at 9: 34108 at 10: 51733 at 11: 60670 at 12: 71208
+W45 T 27 distance 12 part 11/30: X 71208, open pairs 0, words 7348104, rows 7.132e+10, 1075s
+== distance 12 part 12/30
+turns 20
+T 27 distance 12: kept X 2460026, here 43972, tops 100, 25s
+ at 5: 100 at 6: 488 at 7: 2026 at 8: 7779 at 9: 19054 at 10: 30543 at 11: 36794 at 12: 43972
+W45 T 27 distance 12 part 12/30: X 43972, open pairs 0, words 6405344, rows 6.256e+10, 798s
+== distance 12 part 13/30
+turns 20
+T 27 distance 12: kept X 2460026, here 115498, tops 105, 25s
+ at 5: 105 at 6: 517 at 7: 2904 at 8: 14250 at 9: 44387 at 10: 77871 at 11: 95586 at 12: 115498
+W45 T 27 distance 12 part 13/30: X 115498, open pairs 0, words 8669470, rows 3.909e+10, 631s
+== distance 12 part 14/30
+turns 20
+T 27 distance 12: kept X 2460026, here 138430, tops 191, 25s
+ at 5: 191 at 6: 879 at 7: 4247 at 8: 19647 at 9: 56946 at 10: 95707 at 11: 115479 at 12: 138430
+W45 T 27 distance 12 part 14/30: X 138430, open pairs 0, words 14745268, rows 9.343e+10, 966s
+== distance 12 part 15/30
+turns 20
+T 27 distance 12: kept X 2460026, here 80409, tops 126, 12s
+ at 5: 126 at 6: 578 at 7: 2723 at 8: 12219 at 9: 33875 at 10: 56343 at 11: 67599 at 12: 80409
+W45 T 27 distance 12 part 15/30: X 80409, open pairs 0, words 9205276, rows 6.406e+10, 492s
+== distance 12 part 16/30
+turns 20
+T 27 distance 12: kept X 2460026, here 98228, tops 166, 12s
+ at 5: 166 at 6: 808 at 7: 3797 at 8: 17170 at 9: 44976 at 10: 70948 at 11: 83536 at 12: 98228
+W45 T 27 distance 12 part 16/30: X 98228, open pairs 0, words 15802637, rows 1.046e+11, 750s
+== distance 12 part 17/30
+turns 20
+T 27 distance 12: kept X 2460026, here 75145, tops 118, 15s
+ at 5: 118 at 6: 597 at 7: 2742 at 8: 11320 at 9: 31562 at 10: 51900 at 11: 62731 at 12: 75145
+W45 T 27 distance 12 part 17/30: X 75145, open pairs 0, words 7440519, rows 4.442e+10, 400s
+== distance 12 part 18/30
+turns 20
+T 27 distance 12: kept X 2460026, here 36587, tops 56, 11s
+ at 5: 56 at 6: 302 at 7: 1361 at 8: 5778 at 9: 15421 at 10: 25390 at 11: 30778 at 12: 36587
+W45 T 27 distance 12 part 18/30: X 36587, open pairs 0, words 5508448, rows 3.952e+10, 290s
+== distance 12 part 19/30
+turns 20
+T 27 distance 12: kept X 2460026, here 91309, tops 122, 14s
+ at 5: 122 at 6: 596 at 7: 2824 at 8: 11973 at 9: 34941 at 10: 62017 at 11: 76183 at 12: 91309
+W45 T 27 distance 12 part 19/30: X 91309, open pairs 0, words 8305992, rows 5.824e+10, 422s
+== distance 12 part 20/30
+turns 20
+T 27 distance 12: kept X 2460026, here 25031, tops 51, 12s
+ at 5: 51 at 6: 257 at 7: 1059 at 8: 4411 at 9: 11488 at 10: 18005 at 11: 21207 at 12: 25031
+W45 T 27 distance 12 part 20/30: X 25031, open pairs 0, words 1649620, rows 1.808e+10, 152s
+== distance 12 part 21/30
+turns 20
+T 27 distance 12: kept X 2460026, here 86150, tops 134, 12s
+ at 5: 134 at 6: 668 at 7: 3235 at 8: 14224 at 9: 37833 at 10: 60927 at 11: 72578 at 12: 86150
+W45 T 27 distance 12 part 21/30: X 86150, open pairs 0, words 12913448, rows 7.951e+10, 563s
+== distance 12 part 22/30
+turns 20
+T 27 distance 12: kept X 2460026, here 50434, tops 113, 12s
+ at 5: 113 at 6: 577 at 7: 2611 at 8: 10476 at 9: 24707 at 10: 37174 at 11: 43326 at 12: 50434
+W45 T 27 distance 12 part 22/30: X 50434, open pairs 0, words 7641692, rows 6.316e+10, 450s
+== distance 12 part 23/30
+turns 20
+T 27 distance 12: kept X 2460026, here 70619, tops 145, 13s
+ at 5: 145 at 6: 652 at 7: 2826 at 8: 11843 at 9: 30890 at 10: 49816 at 11: 59640 at 12: 70619
+W45 T 27 distance 12 part 23/30: X 70619, open pairs 0, words 9479468, rows 7.759e+10, 574s
+== distance 12 part 24/30
+turns 20
+T 27 distance 12: kept X 2460026, here 72589, tops 126, 11s
+ at 5: 126 at 6: 653 at 7: 3337 at 8: 13257 at 9: 33320 at 10: 51783 at 11: 61412 at 12: 72589
+W45 T 27 distance 12 part 24/30: X 72589, open pairs 0, words 10731656, rows 7.062e+10, 466s
+== distance 12 part 25/30
+turns 20
+T 27 distance 12: kept X 2460026, here 95715, tops 149, 11s
+ at 5: 149 at 6: 771 at 7: 3665 at 8: 16157 at 9: 42918 at 10: 68615 at 11: 80972 at 12: 95715
+W45 T 27 distance 12 part 25/30: X 95715, open pairs 0, words 12955532, rows 7.83e+10, 530s
+== distance 12 part 26/30
+turns 20
+T 27 distance 12: kept X 2460026, here 61096, tops 151, 11s
+ at 5: 151 at 6: 718 at 7: 3139 at 8: 11546 at 9: 28008 at 10: 43613 at 11: 51678 at 12: 61096
+W45 T 27 distance 12 part 26/30: X 61096, open pairs 0, words 8168628, rows 7.668e+10, 544s
+== distance 12 part 27/30
+turns 20
+T 27 distance 12: kept X 2460026, here 72782, tops 94, 12s
+ at 5: 94 at 6: 482 at 7: 2325 at 8: 10564 at 9: 29256 at 10: 49631 at 11: 60766 at 12: 72782
+W45 T 27 distance 12 part 27/30: X 72782, open pairs 0, words 9247816, rows 6.718e+10, 437s
+== distance 12 part 28/30
+turns 20
+T 27 distance 12: kept X 2460026, here 96959, tops 122, 12s
+ at 5: 122 at 6: 622 at 7: 3079 at 8: 13473 at 9: 38352 at 10: 66201 at 11: 80816 at 12: 96959
+W45 T 27 distance 12 part 28/30: X 96959, open pairs 0, words 8163416, rows 5.6e+10, 440s
+== distance 12 part 29/30
+turns 20
+T 27 distance 12: kept X 2460026, here 130346, tops 121, 11s
+ at 5: 121 at 6: 687 at 7: 3586 at 8: 16468 at 9: 49486 at 10: 87064 at 11: 107646 at 12: 130346
+W45 T 27 distance 12 part 29/30: X 130346, open pairs 0, words 14125580, rows 6.423e+10, 467s
+== distance 13 part 0/10
+turns 20
+T 27 distance 13: kept X 3561, here 240, tops 66, 0s
+ at 5: 66 at 6: 155 at 7: 220 at 8: 233 at 9: 237 at 10: 239 at 11: 239 at 12: 239 at 13: 240
+W45 T 27 distance 13 part 0/10: X 240, open pairs 0, words 396184, rows 6.749e+10, 697s
+== distance 13 part 1/10
+turns 20
+T 27 distance 13: kept X 3561, here 354, tops 115, 0s
+ at 5: 115 at 6: 232 at 7: 321 at 8: 346 at 9: 352 at 10: 353 at 11: 354 at 12: 354 at 13: 354
+W45 T 27 distance 13 part 1/10: X 354, open pairs 0, words 641348, rows 1.161e+11, 1253s
+== distance 13 part 2/10
+turns 20
+T 27 distance 13: kept X 3561, here 335, tops 86, 0s
+ at 5: 86 at 6: 202 at 7: 297 at 8: 327 at 9: 332 at 10: 333 at 11: 334 at 12: 334 at 13: 335
+W45 T 27 distance 13 part 2/10: X 335, open pairs 0, words 581960, rows 9.213e+10, 949s
+== distance 13 part 3/10
+turns 20
+T 27 distance 13: kept X 3561, here 331, tops 85, 0s
+ at 5: 85 at 6: 209 at 7: 291 at 8: 320 at 9: 327 at 10: 329 at 11: 329 at 12: 329 at 13: 331
+W45 T 27 distance 13 part 3/10: X 331, open pairs 0, words 517795, rows 8.245e+10, 870s
+== distance 13 part 4/10
+turns 20
+T 27 distance 13: kept X 3561, here 479, tops 121, 0s
+ at 5: 121 at 6: 269 at 7: 410 at 8: 451 at 9: 468 at 10: 473 at 11: 473 at 12: 474 at 13: 479
+W45 T 27 distance 13 part 4/10: X 479, open pairs 0, words 806924, rows 1.278e+11, 1326s
+== distance 13 part 5/10
+turns 20
+T 27 distance 13: kept X 3561, here 355, tops 102, 0s
+ at 5: 102 at 6: 222 at 7: 310 at 8: 348 at 9: 354 at 10: 354 at 11: 354 at 12: 354 at 13: 355
+W45 T 27 distance 13 part 5/10: X 355, open pairs 0, words 611960, rows 1.06e+11, 1129s
+== distance 13 part 6/10
+turns 20
+T 27 distance 13: kept X 3561, here 329, tops 97, 0s
+ at 5: 97 at 6: 209 at 7: 295 at 8: 323 at 9: 328 at 10: 329 at 11: 329 at 12: 329 at 13: 329
+W45 T 27 distance 13 part 6/10: X 329, open pairs 0, words 589490, rows 1.011e+11, 1041s
+== distance 13 part 7/10
+turns 20
+T 27 distance 13: kept X 3561, here 276, tops 71, 0s
+ at 5: 71 at 6: 170 at 7: 246 at 8: 266 at 9: 273 at 10: 274 at 11: 274 at 12: 274 at 13: 276
+W45 T 27 distance 13 part 7/10: X 276, open pairs 0, words 469636, rows 7.609e+10, 786s
+== distance 13 part 8/10
+turns 20
+T 27 distance 13: kept X 3561, here 341, tops 73, 0s
+ at 5: 73 at 6: 168 at 7: 283 at 8: 323 at 9: 337 at 10: 338 at 11: 338 at 12: 339 at 13: 341
+W45 T 27 distance 13 part 8/10: X 341, open pairs 0, words 531932, rows 7.764e+10, 821s
+== distance 13 part 9/10
+turns 20
+T 27 distance 13: kept X 3561, here 521, tops 96, 0s
+ at 5: 96 at 6: 274 at 7: 426 at 8: 490 at 9: 508 at 10: 514 at 11: 515 at 12: 516 at 13: 521
+W45 T 27 distance 13 part 9/10: X 521, open pairs 0, words 788608, rows 1.063e+11, 1099s

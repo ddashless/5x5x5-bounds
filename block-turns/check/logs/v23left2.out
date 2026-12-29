@@ -1,0 +1,27 @@
+turns 28
+C: easiest labelling needs at most 13, target 22, positions 207
+open: 164208281 (1)
+open: 165450703 (2)
+open: 165495317 (1)
+open: 331257463 (1)
+open: 331260921 (1)
+open: 331260919 (15)
+open: 331260915 (2)
+open: 331273799 (75)
+open: 331260925 (2)
+open: 331260917 (59)
+C: positions 207, solutions 1028393, not finished 10 (open pairs 159)
+turns 28
+C: easiest labelling needs at most 13, target 22, positions 207
+open: 165442231 (1)
+open: 165450703 (1)
+open: 331257463 (1)
+open: 331260658 (1)
+open: 331260666 (1)
+open: 331260652 (1)
+open: 331260915 (2)
+open: 331260925 (4)
+open: 331260919 (15)
+open: 331273799 (99)
+open: 331260917 (99)
+C: positions 207, solutions 1050087, not finished 11 (open pairs 225)
